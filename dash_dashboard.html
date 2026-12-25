@@ -2,16 +2,16 @@
 <html lang="es" data-bs-theme="dark">
 	<head>
 		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 		<meta name="description" content="">
 		<meta name="author" content="">
 		<title>Dashboard | PiruBlog</title>
 
 		<!-- Favicon-->
-		<link rel="apple-touch-icon" sizes="180x180" href="img/favicon/apple-touch-icon.png">
-		<link rel="icon" type="image/png" sizes="32x32" href="img/favicon/favicon-32x32.png">
-		<link rel="icon" type="image/png" sizes="16x16" href="img/favicon/favicon-16x16.png">
-		<link rel="manifest" href="img/favicon/site.webmanifest">
+		<link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png">
+		<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png">
+		<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png">
+		<link rel="manifest" href="assets/img/favicon/site.webmanifest">
 
 		<!-- Google Font-->
 		<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,130 +19,73 @@
 		<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&amp;family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&amp;display=swap" rel="stylesheet">
 
 		<!-- Css Bootstrap-->
-		<link rel="stylesheet" href="css/app.css">
+		<link rel="stylesheet" href="assets/css/app.css">
+		<link rel="stylesheet" href="assets/plugin/bootstrap-icons/bootstrap-icons.css">
+		<link rel="stylesheet" href="assets/plugin/simplebar/simplebar.css">
+		<link rel="stylesheet" href="assets/plugin/feathericons/feathericons.css">
 	</head>
 	<body>
 		<div class="wrapper">
 			<nav class="sidebar js-sidebar" id="sidebar">
-				<div class="sidebar-content js-simplebar">
-					<a class="sidebar-brand" href="index.html">
-						<span class="align-middle">PiruBlog</span>
-					</a>
+				<div class="sidebar-content js-simplebar"><a class="sidebar-brand" href="index.html"><span class="align-middle">PiruBlog</span></a>
 					<ul class="sidebar-nav">
-						<li class="sidebar-item active">
-							<a class="sidebar-link" href="dash_dashboard.html">
-								<i class="align-middle" data-feather="sliders"></i>
-								<span class="align-middle">Dashboard</span>
-							</a>
-						</li>
-						<li class="sidebar-item">
-							<a class="sidebar-link collapsed" data-bs-target="#post" data-bs-toggle="collapse">
-								<i class="align-middle" data-feather="layout"></i>
-								<span class="align-middle">Entradas</span>
-							</a>
-							<ul class="sidebar-dropdown list-unstyled collapse" id="post" data-bs-parent="#sidebar">
-								<li class="sidebar-item">
-									<a class="sidebar-link" href="dash_add_post.html">Add post</a>
-								</li>
-								<li class="sidebar-item">
-									<a class="sidebar-link" href="dash_posts.html">Post</a>
-								</li>
-								<li class="sidebar-item">
-									<a class="sidebar-link" href="dash_categories.html">Categories</a>
-								</li>
-								<li class="sidebar-item">
-									<a class="sidebar-link" href="dash_comments.html">Comments</a>
-								</li>
-							</ul>
-						</li>
-						<li class="sidebar-item">
-							<a class="sidebar-link" href="dash_files.html">
-								<i class="align-middle" data-feather="file"></i>
-								<span class="align-middle">Files</span>
-							</a>
-						</li>
-						<li class="sidebar-item">
-							<a class="sidebar-link collapsed" data-bs-target="#pages" data-bs-toggle="collapse">
-								<i class="align-middle" data-feather="file"></i>
-								<span class="align-middle">Pages</span>
-							</a>
-							<ul class="sidebar-dropdown list-unstyled collapse" id="pages" data-bs-parent="#sidebar">
-								<li class="sidebar-item">
-									<a class="sidebar-link" href="dash_add_page.html">Add page</a>
-								</li>
-								<li class="sidebar-item">
-									<a class="sidebar-link" href="dash_pages.html">Pages</a>
-								</li>
-							</ul>
-						</li>
-						<li class="sidebar-item">
-							<a class="sidebar-link" href="dash_messages.html">
-								<i class="align-middle" data-feather="message-square"></i>
-								<span class="align-middle">Messages</span>
-							</a>
-						</li>
-						<li class="sidebar-item">
-							<a class="sidebar-link" href="dash_subscribers.html">
-								<i class="align-middle" data-feather="mail"></i>
-								<span class="align-middle">Subscribers</span>
-							</a>
-						</li>
-						<li class="sidebar-item">
-							<a class="sidebar-link collapsed" data-bs-target="#gallery" data-bs-toggle="collapse">
-								<i class="align-middle" data-feather="grid"></i>
-								<span class="align-middle">Gallery</span>
-							</a>
-							<ul class="sidebar-dropdown list-unstyled collapse" id="gallery" data-bs-parent="#sidebar">
-								<li class="sidebar-item">
-									<a class="sidebar-link" href="dash_add_image.html">Add image</a>
-								</li>
-								<li class="sidebar-item">
-									<a class="sidebar-link" href="dash_gallery.html">Gallery</a>
-								</li>
-							</ul>
-						</li>
-						<li class="sidebar-item">
-							<a class="sidebar-link collapsed" data-bs-target="#widgets" data-bs-toggle="collapse">
-								<i class="align-middle" data-feather="layout"></i>
-								<span class="align-middle">Widgets</span>
-							</a>
-							<ul class="sidebar-dropdown list-unstyled collapse" id="widgets" data-bs-parent="#sidebar">
-								<li class="sidebar-item">
-									<a class="sidebar-link" href="dash_add_widget.html">Add widgets</a>
-								</li>
-								<li class="sidebar-item">
-									<a class="sidebar-link" href="dash_widgets.html">Widgets</a>
-								</li>
-							</ul>
-						</li>
-						<li class="sidebar-item">
-							<a class="sidebar-link" href="dash_menu_editor.html">
-								<i class="align-middle" data-feather="list"></i>
-								<span class="align-middle">Menu</span>
-							</a>
-						</li>
-						<li class="sidebar-item">
-							<a class="sidebar-link" href="dash_users.html">
-								<i class="align-middle" data-feather="users"></i>
-								<span class="align-middle">Users</span>
-							</a>
-						</li>
-						<li class="sidebar-item">
-							<a class="sidebar-link" href="dash_settings.html">
-								<i class="align-middle" data-feather="settings"></i>
-								<span class="align-middle">Settings</span>
-							</a>
-						</li>
+									<li class="sidebar-header">Overview</li>
+									<li class="sidebar-item active"><a class="sidebar-link" href="dash_dashboard.html"><i class="align-middle" data-feather="sliders"></i><span class="align-middle">Dashboard</span></a></li>
+									<li class="sidebar-header">Content</li>
+									<li class="sidebar-item"><a class="sidebar-link collapsed" data-bs-target="#post" data-bs-toggle="collapse"><i class="align-middle" data-feather="edit-3"></i><span class="align-middle">Posts</span></a>
+										<ul class="sidebar-dropdown list-unstyled collapse" id="post" data-bs-parent="#sidebar">
+														<li class="sidebar-item"><a class="sidebar-link" href="dash_posts.html">All Posts</a></li>
+														<li class="sidebar-item"><a class="sidebar-link" href="dash_add_post.html">Add Post</a></li>
+														<li class="sidebar-item"><a class="sidebar-link" href="dash_categories.html">Categories</a></li>
+														<li class="sidebar-item"><a class="sidebar-link" href="dash_comments.html">Comments</a></li>
+										</ul>
+									</li>
+									<li class="sidebar-item"><a class="sidebar-link collapsed" data-bs-target="#pages" data-bs-toggle="collapse"><i class="align-middle" data-feather="file-text"></i><span class="align-middle">Pages</span></a>
+										<ul class="sidebar-dropdown list-unstyled collapse" id="pages" data-bs-parent="#sidebar">
+														<li class="sidebar-item"><a class="sidebar-link" href="dash_pages.html">All Pages</a></li>
+														<li class="sidebar-item"><a class="sidebar-link" href="dash_add_page.html">Add Page</a></li>
+										</ul>
+									</li>
+									<li class="sidebar-item"><a class="sidebar-link collapsed" data-bs-target="#gallery" data-bs-toggle="collapse"><i class="align-middle" data-feather="image"></i><span class="align-middle">Gallery</span></a>
+										<ul class="sidebar-dropdown list-unstyled collapse" id="gallery" data-bs-parent="#sidebar">
+														<li class="sidebar-item"><a class="sidebar-link" href="dash_gallery.html">All Images</a></li>
+														<li class="sidebar-item"><a class="sidebar-link" href="dash_add_image.html">Add Image</a></li>
+										</ul>
+									</li>
+									<li class="sidebar-item"><a class="sidebar-link collapsed" data-bs-target="#files" data-bs-toggle="collapse"><i class="align-middle" data-feather="folder"></i><span class="align-middle">Files</span></a>
+										<ul class="sidebar-dropdown list-unstyled collapse" id="files" data-bs-parent="#sidebar">
+														<li class="sidebar-item"><a class="sidebar-link" href="dash_files.html">All Files</a></li>
+														<li class="sidebar-item"><a class="sidebar-link" href="dash_upload_file.html">Upload File</a></li>
+										</ul>
+									</li>
+									<li class="sidebar-header">Communication</li>
+									<li class="sidebar-item"><a class="sidebar-link" href="dash_messages.html"><i class="align-middle" data-feather="message-square"></i><span class="align-middle">Messages</span></a></li>
+									<li class="sidebar-item"><a class="sidebar-link" href="dash_subscribers.html"><i class="align-middle" data-feather="mail"></i><span class="align-middle">Subscribers</span></a></li>
+									<li class="sidebar-header">Appearance &amp; System</li>
+									<li class="sidebar-item"><a class="sidebar-link collapsed" data-bs-target="#widgets" data-bs-toggle="collapse"><i class="align-middle" data-feather="layout"></i><span class="align-middle">Widgets</span></a>
+										<ul class="sidebar-dropdown list-unstyled collapse" id="widgets" data-bs-parent="#sidebar">
+														<li class="sidebar-item"><a class="sidebar-link" href="dash_widgets.html">All Widgets</a></li>
+														<li class="sidebar-item"><a class="sidebar-link" href="dash_add_widget.html">Add Widget</a></li>
+										</ul>
+									</li>
+									<li class="sidebar-item"><a class="sidebar-link collapsed" data-bs-target="#menu" data-bs-toggle="collapse"><i class="align-middle" data-feather="list"></i><span class="align-middle">Menu</span></a>
+										<ul class="sidebar-dropdown list-unstyled collapse" id="menu" data-bs-parent="#sidebar">
+														<li class="sidebar-item"><a class="sidebar-link" href="dash_menu_editor.html">Menu Editor</a></li>
+														<li class="sidebar-item"><a class="sidebar-link" href="dash_add_menu.html">Add Menu Item</a></li>
+										</ul>
+									</li>
+									<li class="sidebar-item"><a class="sidebar-link" href="dash_users.html"><i class="align-middle" data-feather="users"></i><span class="align-middle">Users</span></a></li>
+									<li class="sidebar-item"><a class="sidebar-link" href="dash_settings.html"><i class="align-middle" data-feather="settings"></i><span class="align-middle">Settings</span></a></li>
+									<li class="sidebar-header">Authentication</li>
+									<li class="sidebar-item"><a class="sidebar-link" href="sign-in.html"><i class="align-middle" data-feather="log-in"></i><span class="align-middle">Sign In</span></a></li>
+									<li class="sidebar-item"><a class="sidebar-link" href="sign-up.html"><i class="align-middle" data-feather="user-plus"></i><span class="align-middle">Sign Up</span></a></li>
 					</ul>
 				</div>
 			</nav>
 			<div class="main">
 
 				<!-- NavBar-->
-				<nav class="navtop">
-					<a class="sidebar-toggle js-sidebar-toggle">
-						<i class="hamburger align-self-center"></i>
-					</a>
+				<nav class="navtop"><a class="sidebar-toggle js-sidebar-toggle"><i class="hamburger align-self-center"></i></a>
 					<div class="navbar-collapse collapse">
 						<ul class="navbar-nav navbar-align">
 							<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
@@ -164,8 +107,7 @@
 								<button class="btn btn-link nav-link dropdown-toggle d-flex align-items-center" id="bd-theme" type="button" data-bs-toggle="dropdown" aria-expanded="false">
 									<svg class="bi my-1 theme-icon-active">
 										<use href="#circle-half"></use>
-									</svg>
-									<span class="d-lg-none ms-2">Toggle theme</span>
+									</svg><span class="d-lg-none ms-2">Toggle theme</span>
 								</button>
 								<ul class="dropdown-menu dropdown-menu-end">
 									<li>
@@ -200,158 +142,91 @@
 									</li>
 								</ul>
 							</li>
-							<li class="nav-item dropdown">
-								<a class="nav-icon dropdown-toggle" id="alertsDropdown" href="#" data-bs-toggle="dropdown">
-									<div class="position-relative">
-										<i class="align-middle" data-feather="bell"></i>
-										<span class="indicator">4</span>
-									</div>
-								</a>
+							<li class="nav-item dropdown"><a class="nav-icon dropdown-toggle" id="alertsDropdown" href="#" data-bs-toggle="dropdown">
+									<div class="position-relative"><i class="align-middle" data-feather="bell"></i><span class="indicator">4</span></div></a>
 								<div class="dropdown-menu dropdown-menu-lg dropdown-menu-end py-0" aria-labelledby="alertsDropdown">
 									<div class="dropdown-menu-header">4 New Notifications</div>
-									<div class="list-group">
-										<a class="list-group-item" href="#">
+									<div class="list-group"><a class="list-group-item" href="#">
 											<div class="row g-0 align-items-center">
-												<div class="col-2">
-													<i class="text-danger" data-feather="alert-circle"></i>
-												</div>
+												<div class="col-2"><i class="text-danger" data-feather="alert-circle"></i></div>
 												<div class="col-10">
 													<div>Update completed</div>
 													<div class="text-muted small mt-1">Restart server 12 to complete the update.</div>
 													<div class="text-muted small mt-1">30m ago</div>
 												</div>
-											</div>
-										</a>
-										<a class="list-group-item" href="#">
+											</div></a><a class="list-group-item" href="#">
 											<div class="row g-0 align-items-center">
-												<div class="col-2">
-													<i class="text-warning" data-feather="bell"></i>
-												</div>
+												<div class="col-2"><i class="text-warning" data-feather="bell"></i></div>
 												<div class="col-10">
 													<div>Lorem ipsum</div>
 													<div class="text-muted small mt-1">Aliquam ex eros, imperdiet vulputate hendrerit et.</div>
 													<div class="text-muted small mt-1">2h ago</div>
 												</div>
-											</div>
-										</a>
-										<a class="list-group-item" href="#">
+											</div></a><a class="list-group-item" href="#">
 											<div class="row g-0 align-items-center">
-												<div class="col-2">
-													<i class="text-primary" data-feather="home"></i>
-												</div>
+												<div class="col-2"><i class="text-primary" data-feather="home"></i></div>
 												<div class="col-10">
 													<div>Login from 192.186.1.8</div>
 													<div class="text-muted small mt-1">5h ago</div>
 												</div>
-											</div>
-										</a>
-										<a class="list-group-item" href="#">
+											</div></a><a class="list-group-item" href="#">
 											<div class="row g-0 align-items-center">
-												<div class="col-2">
-													<i class="text-success" data-feather="user-plus"></i>
-												</div>
+												<div class="col-2"><i class="text-success" data-feather="user-plus"></i></div>
 												<div class="col-10">
 													<div>New connection</div>
 													<div class="text-muted small mt-1">Christina accepted your request.</div>
 													<div class="text-muted small mt-1">14h ago</div>
 												</div>
-											</div>
-										</a>
-									</div>
-									<div class="dropdown-menu-footer">
-										<a class="text-muted" href="#">Show all notifications</a>
-									</div>
+											</div></a></div>
+									<div class="dropdown-menu-footer"><a class="text-muted" href="#">Show all notifications</a></div>
 								</div>
 							</li>
-							<li class="nav-item dropdown">
-								<a class="nav-icon dropdown-toggle" id="messagesDropdown" href="#" data-bs-toggle="dropdown">
-									<div class="position-relative">
-										<i class="align-middle" data-feather="message-square"></i>
-									</div>
-								</a>
+							<li class="nav-item dropdown"><a class="nav-icon dropdown-toggle" id="messagesDropdown" href="#" data-bs-toggle="dropdown">
+									<div class="position-relative"><i class="align-middle" data-feather="message-square"></i></div></a>
 								<div class="dropdown-menu dropdown-menu-lg dropdown-menu-end py-0" aria-labelledby="messagesDropdown">
 									<div class="dropdown-menu-header">
 										<div class="position-relative">4 New Messages</div>
 									</div>
-									<div class="list-group">
-										<a class="list-group-item" href="#">
+									<div class="list-group"><a class="list-group-item" href="#">
 											<div class="row g-0 align-items-center">
-												<div class="col-2">
-													<img class="avatar img-fluid rounded-circle" src="https://dummyimage.com/50x50/d63384/fff.jpg" alt="Vanessa Tucker">
-												</div>
+												<div class="col-2"><img class="avatar img-fluid rounded-circle" src="https://dummyimage.com/50x50/d63384/fff.jpg" alt="Vanessa Tucker"></div>
 												<div class="col-10 ps-2">
 													<div>Vanessa Tucker</div>
 													<div class="text-muted small mt-1">Nam pretium turpis et arcu. Duis arcu tortor.</div>
 													<div class="text-muted small mt-1">15m ago</div>
 												</div>
-											</div>
-										</a>
-										<a class="list-group-item" href="#">
+											</div></a><a class="list-group-item" href="#">
 											<div class="row g-0 align-items-center">
-												<div class="col-2">
-													<img class="avatar img-fluid rounded-circle" src="https://dummyimage.com/50x50/d63384/fff.jpg" alt="William Harris">
-												</div>
+												<div class="col-2"><img class="avatar img-fluid rounded-circle" src="https://dummyimage.com/50x50/d63384/fff.jpg" alt="William Harris"></div>
 												<div class="col-10 ps-2">
 													<div>William Harris</div>
 													<div class="text-muted small mt-1">Curabitur ligula sapien euismod vitae.</div>
 													<div class="text-muted small mt-1">2h ago</div>
 												</div>
-											</div>
-										</a>
-										<a class="list-group-item" href="#">
+											</div></a><a class="list-group-item" href="#">
 											<div class="row g-0 align-items-center">
-												<div class="col-2">
-													<img class="avatar img-fluid rounded-circle" src="https://dummyimage.com/50x50/d63384/fff.jpg" alt="Christina Mason">
-												</div>
+												<div class="col-2"><img class="avatar img-fluid rounded-circle" src="https://dummyimage.com/50x50/d63384/fff.jpg" alt="Christina Mason"></div>
 												<div class="col-10 ps-2">
 													<div>Christina Mason</div>
 													<div class="text-muted small mt-1">Pellentesque auctor neque nec urna.</div>
 													<div class="text-muted small mt-1">4h ago</div>
 												</div>
-											</div>
-										</a>
-										<a class="list-group-item" href="#">
+											</div></a><a class="list-group-item" href="#">
 											<div class="row g-0 align-items-center">
-												<div class="col-2">
-													<img class="avatar img-fluid rounded-circle" src="https://dummyimage.com/50x50/d63384/fff.jpg" alt="Sharon Lessman">
-												</div>
+												<div class="col-2"><img class="avatar img-fluid rounded-circle" src="https://dummyimage.com/50x50/d63384/fff.jpg" alt="Sharon Lessman"></div>
 												<div class="col-10 ps-2">
 													<div>Sharon Lessman</div>
 													<div class="text-muted small mt-1">Aenean tellus metus, bibendum sed, posuere ac, mattis non.</div>
 													<div class="text-muted small mt-1">5h ago</div>
 												</div>
-											</div>
-										</a>
-									</div>
-									<div class="dropdown-menu-footer">
-										<a class="text-muted" href="#">Show all messages</a>
-									</div>
+											</div></a></div>
+									<div class="dropdown-menu-footer"><a class="text-muted" href="dash_messages.html">Show all messages</a></div>
 								</div>
 							</li>
-							<li class="nav-item dropdown">
-								<a class="nav-icon dropdown-toggle d-inline-block d-sm-none" href="#" data-bs-toggle="dropdown">
-									<i class="align-middle" data-feather="settings"></i>
-								</a>
-								<a class="nav-link dropdown-toggle d-none d-sm-inline-block" href="#" data-bs-toggle="dropdown">
-									<img class="avatar img-fluid rounded me-1" src="https://dummyimage.com/50x50/d63384/fff.jpg" alt="Charles Hall">
-									<span>Pirulug</span>
-								</a>
-								<div class="dropdown-menu dropdown-menu-end">
-									<a class="dropdown-item" href="pages-profile.html">
-										<i class="align-middle me-1" data-feather="user"></i> Profile
-									</a>
-									<a class="dropdown-item" href="#">
-										<i class="align-middle me-1" data-feather="pie-chart"></i> Analytics
-									</a>
-									<div class="dropdown-divider"></div>
-									<a class="dropdown-item" href="pages-settings.html">
-										<i class="align-middle me-1" data-feather="settings"></i> Settings &amp; Privacy
-									</a>
-									<a class="dropdown-item" href="#">
-										<i class="align-middle me-1" data-feather="help-circle"></i> Help Center
-									</a>
-									<div class="dropdown-divider"></div>
-									<a class="dropdown-item" href="#">Log out</a>
+							<li class="nav-item dropdown"><a class="nav-icon dropdown-toggle d-inline-block d-sm-none" href="#" data-bs-toggle="dropdown"><i class="align-middle" data-feather="settings"></i></a><a class="nav-link dropdown-toggle d-none d-sm-inline-block" href="#" data-bs-toggle="dropdown"><img class="avatar img-fluid rounded me-1" src="https://dummyimage.com/50x50/d63384/fff.jpg" alt="Charles Hall"><span>Pirulug</span></a>
+								<div class="dropdown-menu dropdown-menu-end"><a class="dropdown-item" href="home_profile.html"><i class="align-middle me-1" data-feather="user"></i> Profile</a><a class="dropdown-item" href="dash_dashboard.html"><i class="align-middle me-1" data-feather="pie-chart"></i> Analytics</a>
+									<div class="dropdown-divider"></div><a class="dropdown-item" href="dash_settings.html"><i class="align-middle me-1" data-feather="settings"></i> Settings &amp; Privacy</a><a class="dropdown-item" href="home_contact.html"><i class="align-middle me-1" data-feather="help-circle"></i> Help Center</a>
+									<div class="dropdown-divider"></div><a class="dropdown-item" href="sign-in.html">Log out</a>
 								</div>
 							</li>
 						</ul>
@@ -363,134 +238,149 @@
 					<div class="mb-3">
 						<h1 class="h3 d-inline align-middle">Dashboard</h1>
 					</div>
-					<div class="card">
-						<h6 class="card-header">Shortcuts</h6>
-						<div class="card-body">
-							<div class="text-center">
-								<a class="btn btn-primary" href="add_post.php">
-									<i class="fa fa-edit"></i>
-									<br>Write Post
-								</a>
-								<a class="btn btn-primary" href="settings.php">
-									<i class="fa fa-cogs"></i>
-									<br> Settings
-								</a>
-								<a class="btn btn-primary" href="messages.php">
-									<i class="fa fa-envelope"></i>
-									<br> Messages
-								</a>
-								<a class="btn btn-primary" href="menu_editor.php">
-									<i class="fa fa-bars"></i>
-									<br> Menu Editor
-								</a>
-								<a class="btn btn-primary" href="add_page.php">
-									<i class="fa fa-file-alt"></i>
-									<br> Add Page
-								</a>
-								<a class="btn btn-primary" href="add_image.php">
-									<i class="fa fa-camera-retro"></i>
-									<br> Add Image
-								</a>
-								<a class="btn btn-primary" href="widgets.php">
-									<i class="fa fa-archive"></i>
-									<br> Widgets
-								</a>
-								<a class="btn btn-primary" href="upload_file.php">
-									<i class="fa fa-upload"></i>
-									<br> Upload File
-								</a>
-								<a class="btn btn-primary" href="../index.php" target="_blank">
-									<i class="fa fa-eye"></i>
-									<br> View Site
-								</a>
+
+					<!-- KPI Stat Cards-->
+					<div class="row">
+						<div class="col-sm-6 col-xl-3">
+							<div class="card">
+								<div class="card-body">
+									<div class="row">
+										<div class="col mt-0">
+											<h5 class="card-title">Monthly Views</h5>
+										</div>
+										<div class="col-auto">
+											<div class="stat text-primary"><i class="bi bi-eye"></i></div>
+										</div>
+									</div>
+									<h1 class="mt-1 mb-3">24,890</h1>
+									<div class="mb-0"><span class="text-success"><i class="bi bi-arrow-up-short"></i>12.4%</span><span class="text-body-secondary ms-1">Since last month</span></div>
+								</div>
+							</div>
+						</div>
+						<div class="col-sm-6 col-xl-3">
+							<div class="card">
+								<div class="card-body">
+									<div class="row">
+										<div class="col mt-0">
+											<h5 class="card-title">Published Posts</h5>
+										</div>
+										<div class="col-auto">
+											<div class="stat text-primary"><i class="bi bi-file-earmark-text"></i></div>
+										</div>
+									</div>
+									<h1 class="mt-1 mb-3">48</h1>
+									<div class="mb-0"><span class="text-success"><i class="bi bi-arrow-up-short"></i>6</span><span class="text-body-secondary ms-1">New this month</span></div>
+								</div>
+							</div>
+						</div>
+						<div class="col-sm-6 col-xl-3">
+							<div class="card">
+								<div class="card-body">
+									<div class="row">
+										<div class="col mt-0">
+											<h5 class="card-title">Comments</h5>
+										</div>
+										<div class="col-auto">
+											<div class="stat text-primary"><i class="bi bi-chat-dots"></i></div>
+										</div>
+									</div>
+									<h1 class="mt-1 mb-3">184</h1>
+									<div class="mb-0"><span class="text-warning"><i class="bi bi-clock"></i> 5</span><span class="text-body-secondary ms-1">Pending review</span></div>
+								</div>
+							</div>
+						</div>
+						<div class="col-sm-6 col-xl-3">
+							<div class="card">
+								<div class="card-body">
+									<div class="row">
+										<div class="col mt-0">
+											<h5 class="card-title">Subscribers</h5>
+										</div>
+										<div class="col-auto">
+											<div class="stat text-primary"><i class="bi bi-people"></i></div>
+										</div>
+									</div>
+									<h1 class="mt-1 mb-3">1,320</h1>
+									<div class="mb-0"><span class="text-success"><i class="bi bi-arrow-up-short"></i>4.8%</span><span class="text-body-secondary ms-1">Since last week</span></div>
+								</div>
 							</div>
 						</div>
 					</div>
+
+					<!-- Traffic Chart + Quick Shortcuts-->
 					<div class="row">
-						<div class="col-md-6 column">
+						<div class="col-lg-8">
 							<div class="card">
-								<h6 class="card-header">Statistics</h6>
+								<div class="card-header">
+									<h5 class="card-title mb-0">Traffic Overview</h5>
+								</div>
 								<div class="card-body">
-									<ul class="list-group">
-										<li class="list-group-item d-flex justify-content-between align-items-start">
-											<a href="posts.php">
-												<i class="fa fa-list"></i> Posts
-											</a>
-											<span class="badge bg-primary rounded-pill">2</span>
-										</li>
-										<li class="list-group-item d-flex justify-content-between align-items-start">
-											<a href="categories.php">
-												<i class="fa fa-list-ol"></i> Categories
-											</a>
-											<span class="badge bg-primary rounded-pill">5</span>
-										</li>
-										<li class="list-group-item d-flex justify-content-between align-items-start">
-											<a href="comments.php">
-												<i class="fa fa-comments"></i> Comments
-											</a>
-											<span class="badge bg-primary rounded-pill">9</span>
-										</li>
-										<li class="list-group-item d-flex justify-content-between align-items-start">
-											<a href="gallery.php">
-												<i class="fa fa-image"></i> Images
-											</a>
-											<span class="badge bg-primary rounded-pill">2</span>
-										</li>
-										<li class="list-group-item d-flex justify-content-between align-items-start">
-											<a href="pages.php">
-												<i class="fa fa-file-alt"></i> Pages
-											</a>
-											<span class="badge bg-primary rounded-pill">1</span>
-										</li>
-										<li class="list-group-item d-flex justify-content-between align-items-start">
-											<a href="widgets.php">
-												<i class="fa fa-archive"></i> Widgets
-											</a>
-											<span class="badge bg-primary rounded-pill">1</span>
-										</li>
-										<li class="list-group-item d-flex justify-content-between align-items-start">
-											<a href="files.php">
-												<i class="fa fa-folder-open"></i> Files
-											</a>
-											<span class="badge bg-primary rounded-pill">15</span>
-										</li>
-										<li class="list-group-item d-flex justify-content-between align-items-start">
-											<a href="messages.php">
-												<i class="fa fa-envelope"></i> Messages
-											</a>
-											<span class="badge bg-primary rounded-pill">0</span>
-										</li>
-										<li class="list-group-item d-flex justify-content-between align-items-start">
-											<a href="users.php">
-												<i class="fa fa-users"></i> Users
-											</a>
-											<span class="badge bg-primary rounded-pill">1</span>
-										</li>
+									<canvas id="dashboard-traffic-chart" height="110"></canvas>
+								</div>
+							</div>
+						</div>
+						<div class="col-lg-4">
+							<div class="card">
+								<div class="card-header">
+									<h5 class="card-title mb-0">Quick Shortcuts</h5>
+								</div>
+								<div class="card-body">
+									<div class="row g-2">
+										<div class="col-6"><a class="btn btn-primary w-100 py-3" href="dash_add_post.html"><i class="bi bi-pencil-square d-block fs-5 mb-1"></i>Write Post</a></div>
+										<div class="col-6"><a class="btn btn-outline-primary w-100 py-3" href="dash_add_page.html"><i class="bi bi-file-earmark-plus d-block fs-5 mb-1"></i>Add Page</a></div>
+										<div class="col-6"><a class="btn btn-outline-primary w-100 py-3" href="dash_add_image.html"><i class="bi bi-camera d-block fs-5 mb-1"></i>Add Image</a></div>
+										<div class="col-6"><a class="btn btn-outline-primary w-100 py-3" href="dash_upload_file.html"><i class="bi bi-upload d-block fs-5 mb-1"></i>Upload File</a></div>
+										<div class="col-6"><a class="btn btn-outline-secondary w-100 py-3" href="dash_settings.html"><i class="bi bi-gear d-block fs-5 mb-1"></i>Settings</a></div>
+										<div class="col-6"><a class="btn btn-outline-secondary w-100 py-3" href="index.html" target="_blank"><i class="bi bi-box-arrow-up-right d-block fs-5 mb-1"></i>View Site</a></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- Statistics + Recent Comments-->
+					<div class="row">
+						<div class="col-lg-5">
+							<div class="card">
+								<div class="card-header">
+									<h5 class="card-title mb-0">Site Summary</h5>
+								</div>
+								<div class="card-body">
+									<ul class="list-group list-group-flush">
+										<li class="list-group-item d-flex justify-content-between align-items-center px-0"><a class="text-decoration-none" href="dash_posts.html"><i class="bi bi-list me-2"></i>Posts</a><span class="badge bg-primary rounded-pill">48</span></li>
+										<li class="list-group-item d-flex justify-content-between align-items-center px-0"><a class="text-decoration-none" href="dash_categories.html"><i class="bi bi-list-ol me-2"></i>Categories</a><span class="badge bg-primary rounded-pill">5</span></li>
+										<li class="list-group-item d-flex justify-content-between align-items-center px-0"><a class="text-decoration-none" href="dash_comments.html"><i class="bi bi-chat-dots me-2"></i>Comments</a><span class="badge bg-primary rounded-pill">184</span></li>
+										<li class="list-group-item d-flex justify-content-between align-items-center px-0"><a class="text-decoration-none" href="dash_gallery.html"><i class="bi bi-image me-2"></i>Gallery Images</a><span class="badge bg-primary rounded-pill">12</span></li>
+										<li class="list-group-item d-flex justify-content-between align-items-center px-0"><a class="text-decoration-none" href="dash_pages.html"><i class="bi bi-file-earmark-text me-2"></i>Pages</a><span class="badge bg-primary rounded-pill">4</span></li>
+										<li class="list-group-item d-flex justify-content-between align-items-center px-0"><a class="text-decoration-none" href="dash_files.html"><i class="bi bi-folder2-open me-2"></i>Files</a><span class="badge bg-primary rounded-pill">15</span></li>
+										<li class="list-group-item d-flex justify-content-between align-items-center px-0"><a class="text-decoration-none" href="dash_messages.html"><i class="bi bi-envelope me-2"></i>Unread Messages</a><span class="badge bg-danger rounded-pill">3</span></li>
+										<li class="list-group-item d-flex justify-content-between align-items-center px-0"><a class="text-decoration-none" href="dash_users.html"><i class="bi bi-people me-2"></i>Users</a><span class="badge bg-primary rounded-pill">4</span></li>
 									</ul>
 								</div>
 							</div>
 						</div>
-						<div class="col-md-6 column">
+						<div class="col-lg-7">
 							<div class="card">
-								<h6 class="card-header">Recent Comments</h6>
-								<div class="card-container-toggle">
-									<div class="card-body">
-										<div class="row">
-											<div class="col-md-2 d-flex align-items-center">
-												<img class="img-thumbnail" src="https://dummyimage.com/150x150/d63384/fff.jpg">
-											</div>
-											<div class="col-md-10">
-												<a href="comments.php?edit-id=9">
-													<span>Comment by <strong>admin </strong> on <strong>28.02.2023, 02:53</strong>
-													</span>
-												</a>
-												<br>
-												<strong>Status:</strong>
-												<span class="badge bg-success">Approved</span>
-												<p>
-													<i>Lorem Ipsum es simplemente el texto de relleno de las imprentas y archivos de texto. </i>
-												</p>
-											</div>
+								<div class="card-header d-flex justify-content-between align-items-center">
+									<h5 class="card-title mb-0">Recent Comments</h5><a class="btn btn-sm btn-outline-secondary" href="dash_comments.html">View All</a>
+								</div>
+								<div class="card-body">
+									<div class="d-flex gap-3 pb-3 mb-3 border-bottom"><img class="rounded-circle border flex-shrink-0" src="https://dummyimage.com/44x44/d63384/fff.jpg" width="44" height="44" alt="Alex Morgan">
+										<div class="flex-grow-1">
+											<div class="d-flex justify-content-between align-items-center mb-1"><span><strong>Alex Morgan</strong> on <a class="text-decoration-none" href="dash_comments.html">Getting Started with Bootstrap 5</a></span><span class="badge bg-success">Approved</span></div>
+											<p class="mb-1 text-body-secondary">Great walkthrough! The dark mode setup worked right out of the box.</p><small class="text-body-secondary"><i class="bi bi-clock me-1"></i>2 hours ago</small>
+										</div>
+									</div>
+									<div class="d-flex gap-3 pb-3 mb-3 border-bottom"><img class="rounded-circle border flex-shrink-0" src="https://dummyimage.com/44x44/0d6efd/fff.jpg" width="44" height="44" alt="Elena Rivera">
+										<div class="flex-grow-1">
+											<div class="d-flex justify-content-between align-items-center mb-1"><span><strong>Elena Rivera</strong> on <a class="text-decoration-none" href="dash_comments.html">Webpack 5 Asset Modules Guide</a></span><span class="badge bg-warning text-dark">Pending</span></div>
+											<p class="mb-1 text-body-secondary">Could you also add an example for custom font paths with Sass?</p><small class="text-body-secondary"><i class="bi bi-clock me-1"></i>5 hours ago</small>
+										</div>
+									</div>
+									<div class="d-flex gap-3"><img class="rounded-circle border flex-shrink-0" src="https://dummyimage.com/44x44/198754/fff.jpg" width="44" height="44" alt="Daniel Brooks">
+										<div class="flex-grow-1">
+											<div class="d-flex justify-content-between align-items-center mb-1"><span><strong>Daniel Brooks</strong> on <a class="text-decoration-none" href="dash_comments.html">Sample Post Title 1</a></span><span class="badge bg-success">Approved</span></div>
+											<p class="mb-1 text-body-secondary">Clean typography and super fast load times. Keep up the great work!</p><small class="text-body-secondary"><i class="bi bi-clock me-1"></i>Yesterday</small>
 										</div>
 									</div>
 								</div>
@@ -504,26 +394,14 @@
 					<div class="container-fluid">
 						<div class="row text-muted">
 							<div class="col-6 text-start">
-								<p class="mb-0">
-									<a class="text-muted" href="index.html">
-										<strong>PiruBlog</strong>
-									</a> &copy;<i>Admin dashboard</i>
-								</p>
+								<p class="mb-0"><a class="text-muted" href="index.html"><strong>PiruBlog</strong></a> &copy;<i>Admin dashboard</i></p>
 							</div>
 							<div class="col-6 text-end">
 								<ul class="list-inline">
-									<li class="list-inline-item">
-										<a class="text-muted" href="#">Support</a>
-									</li>
-									<li class="list-inline-item">
-										<a class="text-muted" href="#">Help Center</a>
-									</li>
-									<li class="list-inline-item">
-										<a class="text-muted" href="#">Privacy</a>
-									</li>
-									<li class="list-inline-item">
-										<a class="text-muted" href="#">Terms</a>
-									</li>
+									<li class="list-inline-item"><a class="text-muted" href="#">Support</a></li>
+									<li class="list-inline-item"><a class="text-muted" href="#">Help Center</a></li>
+									<li class="list-inline-item"><a class="text-muted" href="#">Privacy</a></li>
+									<li class="list-inline-item"><a class="text-muted" href="#">Terms</a></li>
 								</ul>
 							</div>
 						</div>
@@ -533,6 +411,48 @@
 		</div>
 
 		<!-- Js Bootstrap-->
-		<script src="js/app.js"></script>
+		<script src="assets/plugin/simplebar/simplebar.js"></script>
+		<script src="assets/js/app.js"></script>
+		<script src="assets/plugin/feathericons/feathericons.js"></script>
+		<script src="assets/plugin/chartjs/chartjs.js"></script>
+		<script>
+			document.addEventListener('DOMContentLoaded', function () {
+			  const ctx = document.getElementById('dashboard-traffic-chart');
+			  if (!ctx || !window.Chart) return;
+			  new window.Chart(ctx, {
+			    type: 'line',
+			    data: {
+			      labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug'],
+			      datasets: [
+			        {
+			          label: 'Page Views',
+			          data: [12400, 15800, 14900, 18200, 21500, 19800, 23400, 24890],
+			          borderColor: '#ff0055',
+			          backgroundColor: 'rgba(255, 0, 85, 0.12)',
+			          fill: true,
+			          tension: 0.35
+			        },
+			        {
+			          label: 'Unique Visitors',
+			          data: [7800, 9400, 8900, 11200, 13400, 12600, 14900, 16120],
+			          borderColor: '#3b7ddd',
+			          backgroundColor: 'rgba(59, 125, 221, 0.08)',
+			          fill: true,
+			          tension: 0.35
+			        }
+			      ]
+			    },
+			    options: {
+			      responsive: true,
+			      plugins: {
+			        legend: { position: 'top' }
+			      },
+			      scales: {
+			        y: { beginAtZero: true }
+			      }
+			    }
+			  });
+			});
+		</script>
 	</body>
 </html>

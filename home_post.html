@@ -2,16 +2,16 @@
 <html lang="en">
 	<head>
 		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 		<meta name="description" content="">
 		<meta name="author" content="">
 		<title>Index | PiruBlog</title>
 
 		<!-- Favicon-->
-		<link rel="apple-touch-icon" sizes="180x180" href="img/favicon/apple-touch-icon.png">
-		<link rel="icon" type="image/png" sizes="32x32" href="img/favicon/favicon-32x32.png">
-		<link rel="icon" type="image/png" sizes="16x16" href="img/favicon/favicon-16x16.png">
-		<link rel="manifest" href="img/favicon/site.webmanifest">
+		<link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png">
+		<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png">
+		<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png">
+		<link rel="manifest" href="assets/img/favicon/site.webmanifest">
 
 		<!-- Google Font-->
 		<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,30 +19,18 @@
 		<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&amp;family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&amp;display=swap" rel="stylesheet">
 
 		<!-- Core theme CSS (includes Bootstrap)-->
-		<link href="css/app.css" rel="stylesheet">
+		<link href="assets/css/app.css" rel="stylesheet">
+		<link href="assets/plugin/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
 	</head>
 	<body>
 		<header class="container my-4">
 			<div class="row align-items-center">
 				<div class="col-3">
-					<div class="d-lg-none">
-						<button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-main" aria-controls="navbar-main" aria-expanded="false" aria-label="Toggle navigation">
-							<i class="fa fa-bars"></i>
-						</button>
-					</div>
 					<div class="d-lg-inline-block d-none">
-						<button class="btn btn-facebook me-1">
-							<i class="fa fa-facebook"></i>
-						</button>
-						<button class="btn btn-twitter me-1">
-							<i class="fa fa-twitter"></i>
-						</button>
-						<button class="btn btn-instagram me-1">
-							<i class="fa fa-instagram"></i>
-						</button>
-						<button class="btn btn-youtube me-1">
-							<i class="fa fa-youtube"></i>
-						</button>
+						<button class="btn btn-facebook me-1"><i class="bi bi-facebook"></i></button>
+						<button class="btn btn-twitter me-1"><i class="bi bi-twitter"></i></button>
+						<button class="btn btn-instagram me-1"><i class="bi bi-instagram"></i></button>
+						<button class="btn btn-youtube me-1"><i class="bi bi-youtube"></i></button>
 					</div>
 				</div>
 				<div class="col-6">
@@ -106,72 +94,59 @@
 		</header>
 
 		<!-- Responsive navbar-->
-		<nav class="navbar navbar-expand-lg bg-body">
-			<div class="container justify-content-center">
-				<div class="d-lg-none navbar-brand">Menu</div>
+		<nav class="navbar navbar-expand-lg bg-body blog-navbar">
+			<div class="container"><a class="navbar-brand d-lg-none fw-semibold" href="index.html"><i class="bi bi-journal-richtext me-2"></i>Menu</a>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-main" aria-controls="navbar-main" aria-expanded="false" aria-label="Toggle navigation"><i class="bi bi-list fs-4"></i></button>
 				<div class="collapse navbar-collapse justify-content-between" id="navbar-main">
-					<ul class="navbar-nav">
-						<li class="nav-item">
-							<a class="nav-link active" href="index.html">
-								<i class="fa fa-home me-1"></i>Home
-							</a>
+					<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+						<li class="nav-item"><a class="nav-link active" href="index.html"><i class="bi bi-house"></i><span>Home</span></a></li>
+						<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false"><span><i class="bi bi-file-earmark-text me-1"></i>Articles</span></a>
+							<ul class="dropdown-menu">
+								<li><a class="dropdown-item" href="home_blog.html"><i class="bi bi-grid"></i>All Articles</a></li>
+								<li><a class="dropdown-item" href="home_post.html"><i class="bi bi-file-text"></i>Single Post</a></li>
+								<li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle" href="#" role="button" aria-expanded="false"><span><i class="bi bi-tags me-1"></i>Categories</span></a>
+									<ul class="dropdown-menu">
+										<li><a class="dropdown-item" href="home_category.html"><i class="bi bi-palette"></i>Web Design</a></li>
+										<li><a class="dropdown-item" href="home_category.html"><i class="bi bi-filetype-js"></i>JavaScript</a></li>
+										<li><a class="dropdown-item" href="home_category.html"><i class="bi bi-filetype-html"></i>HTML &amp; CSS</a></li>
+										<li><a class="dropdown-item" href="home_category.html"><i class="bi bi-book"></i>Tutorials</a></li>
+									</ul>
+								</li>
+								<li>
+									<hr class="dropdown-divider">
+								</li>
+								<li><a class="dropdown-item" href="home_search.html"><i class="bi bi-search"></i>Search</a></li>
+							</ul>
 						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="dash_dashboard.html">
-								<i class="fa fa-circle me-1"></i>Dashboard
-							</a>
+						<li class="nav-item"><a class="nav-link" href="home_gallery.html"><i class="bi bi-images"></i><span>Gallery</span></a></li>
+						<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false"><span><i class="bi bi-collection me-1"></i>Pages</span></a>
+							<ul class="dropdown-menu">
+								<li><a class="dropdown-item" href="home_page.html"><i class="bi bi-info-circle"></i>About</a></li>
+								<li><a class="dropdown-item" href="home_login.html"><i class="bi bi-box-arrow-in-right"></i>Membership</a></li>
+								<li><a class="dropdown-item" href="home_profile.html"><i class="bi bi-person-gear"></i>Profile Settings</a></li>
+								<li>
+									<hr class="dropdown-divider">
+								</li>
+								<li><a class="dropdown-item" href="dash_dashboard.html"><i class="bi bi-speedometer2"></i>Dashboard</a></li>
+							</ul>
 						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="home_login.html">
-								<i class="fa fa-circle me-1"></i>Login
-							</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="home_post.html">
-								<i class="fa fa-circle me-1"></i>Post
-							</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="home_gallery.html">
-								<i class="fa fa-images me-1"></i>Gallery
-							</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="home_blog.html">
-								<i class="fa fa-list me-1"></i>Articles
-							</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="home_contact.html">
-								<i class="fa fa-circle me-1"></i>Contact
-							</a>
-						</li>
+						<li class="nav-item"><a class="nav-link" href="home_contact.html"><i class="bi bi-envelope"></i><span>Contact</span></a></li>
 					</ul>
-					<ul class="navbar-nav">
-						<li class="nav-item dropdown">
-							<a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
-								<img class="avatar img-fluid rounded me-1" src="https://dummyimage.com/50x50/d63384/fff.jpg" alt="Charles Hall">
-								<span>Pirulug</span>
-							</a>
-							<div class="dropdown-menu dropdown-menu-end">
-								<a class="dropdown-item" href="pages-profile.html">
-									<i class="align-middle me-1" data-feather="user"></i> Profile
-								</a>
-								<a class="dropdown-item" href="#">
-									<i class="align-middle me-1" data-feather="pie-chart"></i> Analytics
-								</a>
-								<div class="dropdown-divider"></div>
-								<a class="dropdown-item" href="pages-settings.html">
-									<i class="align-middle me-1" data-feather="settings"></i> Settings &amp; Privacy
-								</a>
-								<a class="dropdown-item" href="#">
-									<i class="align-middle me-1" data-feather="help-circle"></i> Help Center
-								</a>
-								<div class="dropdown-divider"></div>
-								<a class="dropdown-item" href="#">
-									<i class="align-middle me-1" data-feather="log-out"></i>Log out
-								</a>
-							</div>
+					<ul class="navbar-nav ms-lg-auto">
+						<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><span class="d-inline-flex align-items-center"><img class="avatar img-fluid rounded me-2" src="https://dummyimage.com/50x50/d63384/fff.jpg" alt="Pirulug"><span>Pirulug</span></span></a>
+							<ul class="dropdown-menu dropdown-menu-end">
+								<li><a class="dropdown-item" href="home_profile.html"><i class="bi bi-person"></i>Profile</a></li>
+								<li><a class="dropdown-item" href="dash_dashboard.html"><i class="bi bi-speedometer2"></i>Dashboard</a></li>
+								<li>
+									<hr class="dropdown-divider">
+								</li>
+								<li><a class="dropdown-item" href="dash_settings.html"><i class="bi bi-gear"></i>Settings &amp; Privacy</a></li>
+								<li><a class="dropdown-item" href="home_contact.html"><i class="bi bi-question-circle"></i>Help Center</a></li>
+								<li>
+									<hr class="dropdown-divider">
+								</li>
+								<li><a class="dropdown-item" href="sign-in.html"><i class="bi bi-box-arrow-right"></i>Log out</a></li>
+							</ul>
 						</li>
 					</ul>
 				</div>
@@ -197,20 +172,16 @@
 							<!-- Post meta content-->
 							<div class="text-muted fst-italic mb-2">Posted on January 1, 2022 by Start Bootstrap</div>
 
-							<!-- Post categories-->
-							<a class="badge bg-secondary text-decoration-none link-light" href="#!">Web Design</a>
-							<a class="badge bg-secondary text-decoration-none link-light" href="#!">Freebies</a>
+							<!-- Post categories--><a class="badge bg-secondary text-decoration-none link-light" href="#!">Web Design</a><a class="badge bg-secondary text-decoration-none link-light" href="#!">Freebies</a>
 						</header>
 
 						<!-- Preview image figure-->
-						<figure class="mb-4">
-							<img class="img-fluid rounded" src="https://dummyimage.com/900x400/ced4da/6c757d.jpg" alt="...">
-						</figure>
+						<figure class="mb-4"><img class="img-fluid rounded" src="https://dummyimage.com/900x400/ced4da/6c757d.jpg" alt="..."></figure>
 
 						<!-- Post content-->
 						<section class="mb-5">
 							<p class="fs-5 mb-4">Science is an enterprise that should be cherished as an activity of the free human mind. Because it transforms who we are, how we live, and it gives us an understanding of our place in the universe.</p>
-							<p class="fs-5 mb-4">The universe is large and old, and the ingredients for life as we know it are everywhere, so there's no reason to think that Earth would be unique in that regard. Whether of not the life became intelligent is a different question, and we'll see if we find that.</p>
+							<p class="fs-5 mb-4">The universe is large and old, and the ingredients for life as we know it are everywhere, so there's no reason to think that Earth would be unique in that regard. Whether or not the life became intelligent is a different question, and we'll see if we find that.</p>
 							<p class="fs-5 mb-4">If you get asteroids about a kilometer in size, those are large enough and carry enough energy into our system to disrupt transportation, communication, the food chains, and that can be a really bad day on Earth.</p>
 							<h2 class="fw-bolder mb-4 mt-5">I have odd cosmic thoughts every day</h2>
 							<p class="fs-5 mb-4">For me, the most fascinating interface is Twitter. I have odd cosmic thoughts every day and I realized I could hold them to myself or share them with people who might be interested.</p>
@@ -219,54 +190,79 @@
 					</article>
 
 					<!-- Comments section-->
-					<section class="mb-5">
+					<section class="mb-5" id="comments">
 						<div class="card">
+							<div class="card-header d-flex justify-content-between align-items-center">
+								<h5 class="mb-0"><i class="bi bi-chat-dots me-2"></i>Comments<span class="badge text-bg-secondary ms-2">4</span></h5>
+								<div class="dropdown">
+									<button class="btn btn-sm btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-sort-down me-1"></i>Newest</button>
+									<ul class="dropdown-menu dropdown-menu-end">
+										<li><a class="dropdown-item active" href="#comments">Newest</a></li>
+										<li><a class="dropdown-item" href="#comments">Oldest</a></li>
+										<li><a class="dropdown-item" href="#comments">Most Liked</a></li>
+									</ul>
+								</div>
+							</div>
 							<div class="card-body">
 
 								<!-- Comment form-->
-								<form class="mb-4">
-									<textarea class="form-control" rows="3" placeholder="Join the discussion and leave a comment!"></textarea>
+								<form class="bg-body-tertiary border rounded p-3 mb-4">
+									<label class="form-label fw-semibold" for="comment-textarea">Leave a comment</label>
+									<textarea class="form-control mb-3" id="comment-textarea" rows="3" placeholder="Join the discussion and leave a comment..." required=""></textarea>
+									<div class="d-flex flex-wrap justify-content-between align-items-center gap-2"><small class="text-body-secondary"><i class="bi bi-info-circle me-1"></i>Please keep comments respectful and on topic.</small>
+										<button class="btn btn-primary btn-sm" type="submit"><i class="bi bi-send me-1"></i>Post Comment</button>
+									</div>
 								</form>
 
-								<!-- Comment with nested comments-->
-								<div class="d-flex mb-4">
-
-									<!-- Parent comment-->
-									<div class="flex-shrink-0">
-										<img class="rounded-circle" src="https://dummyimage.com/50x50/ced4da/6c757d.jpg" alt="...">
-									</div>
-									<div class="ms-3">
-										<div class="fw-bold">Commenter Name</div>If you're going to lead a space frontier, it has to be government; it'll never be private enterprise. Because the space frontier is dangerous, and it's expensive, and it has unquantified risks.
-
-										<!-- Child comment 1-->
-										<div class="d-flex mt-4">
-											<div class="flex-shrink-0">
-												<img class="rounded-circle" src="https://dummyimage.com/50x50/ced4da/6c757d.jpg" alt="...">
-											</div>
-											<div class="ms-3">
-												<div class="fw-bold">Commenter Name</div>And under those conditions, you cannot establish a capital-market evaluation of that enterprise. You can't get investors.
-											</div>
+								<!-- Comment with nested replies-->
+								<div class="d-flex gap-3 pb-4 mb-4 border-bottom">
+									<div class="flex-shrink-0"><img class="rounded-circle border" src="https://dummyimage.com/44x44/ced4da/6c757d.jpg" width="44" height="44" alt="Alex Morgan"></div>
+									<div class="flex-grow-1">
+										<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
+											<div class="d-flex align-items-center gap-2"><span class="fw-semibold">Alex Morgan</span></div><small class="text-body-secondary"><i class="bi bi-clock me-1"></i>2 hours ago</small>
 										</div>
+										<p class="mb-2">If you're going to lead a space frontier, it has to be government; it'll never be private enterprise. Because the space frontier is dangerous, and it's expensive, and it has unquantified risks.</p>
+										<div class="d-flex align-items-center gap-3"><a class="text-decoration-none text-body-secondary small" href="#!"><i class="bi bi-hand-thumbs-up me-1"></i>12</a><a class="text-decoration-none text-body-secondary small" href="#!"><i class="bi bi-reply me-1"></i>Reply</a></div>
 
-										<!-- Child comment 2-->
-										<div class="d-flex mt-4">
-											<div class="flex-shrink-0">
-												<img class="rounded-circle" src="https://dummyimage.com/50x50/ced4da/6c757d.jpg" alt="...">
+										<!-- Nested replies-->
+										<div class="mt-3 ps-3 border-start border-2">
+
+											<!-- Child comment 1-->
+											<div class="d-flex gap-3 mb-3">
+												<div class="flex-shrink-0"><img class="rounded-circle border" src="https://dummyimage.com/36x36/ced4da/6c757d.jpg" width="36" height="36" alt="Elena Rivera"></div>
+												<div class="flex-grow-1">
+													<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
+														<div class="d-flex align-items-center gap-2"><span class="fw-semibold">Elena Rivera</span><span class="badge text-bg-primary">Author</span></div><small class="text-body-secondary"><i class="bi bi-clock me-1"></i>1 hour ago</small>
+													</div>
+													<p class="mb-2">And under those conditions, you cannot establish a capital-market evaluation of that enterprise. You can't get investors.</p>
+													<div class="d-flex align-items-center gap-3"><a class="text-decoration-none text-body-secondary small" href="#!"><i class="bi bi-hand-thumbs-up me-1"></i>5</a><a class="text-decoration-none text-body-secondary small" href="#!"><i class="bi bi-reply me-1"></i>Reply</a></div>
+												</div>
 											</div>
-											<div class="ms-3">
-												<div class="fw-bold">Commenter Name</div>When you put money directly to a problem, it makes a good headline.
+
+											<!-- Child comment 2-->
+											<div class="d-flex gap-3">
+												<div class="flex-shrink-0"><img class="rounded-circle border" src="https://dummyimage.com/36x36/ced4da/6c757d.jpg" width="36" height="36" alt="Daniel Brooks"></div>
+												<div class="flex-grow-1">
+													<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
+														<div class="d-flex align-items-center gap-2"><span class="fw-semibold">Daniel Brooks</span></div><small class="text-body-secondary"><i class="bi bi-clock me-1"></i>45 minutes ago</small>
+													</div>
+													<p class="mb-2">When you put money directly into a problem, it makes a good headline.</p>
+													<div class="d-flex align-items-center gap-3"><a class="text-decoration-none text-body-secondary small" href="#!"><i class="bi bi-hand-thumbs-up me-1"></i>3</a><a class="text-decoration-none text-body-secondary small" href="#!"><i class="bi bi-reply me-1"></i>Reply</a></div>
+												</div>
 											</div>
 										</div>
 									</div>
 								</div>
 
 								<!-- Single comment-->
-								<div class="d-flex">
-									<div class="flex-shrink-0">
-										<img class="rounded-circle" src="https://dummyimage.com/50x50/ced4da/6c757d.jpg" alt="...">
-									</div>
-									<div class="ms-3">
-										<div class="fw-bold">Commenter Name</div>When I look at the universe and all the ways the universe wants to kill us, I find it hard to reconcile that with statements of beneficence.
+								<div class="d-flex gap-3">
+									<div class="flex-shrink-0"><img class="rounded-circle border" src="https://dummyimage.com/44x44/ced4da/6c757d.jpg" width="44" height="44" alt="Sofia Chen"></div>
+									<div class="flex-grow-1">
+										<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
+											<div class="d-flex align-items-center gap-2"><span class="fw-semibold">Sofia Chen</span></div><small class="text-body-secondary"><i class="bi bi-clock me-1"></i>Yesterday</small>
+										</div>
+										<p class="mb-2">When I look at the universe and all the ways the universe wants to kill us, I find it hard to reconcile that with statements of beneficence.</p>
+										<div class="d-flex align-items-center gap-3"><a class="text-decoration-none text-body-secondary small" href="#!"><i class="bi bi-hand-thumbs-up me-1"></i>8</a><a class="text-decoration-none text-body-secondary small" href="#!"><i class="bi bi-reply me-1"></i>Reply</a></div>
 									</div>
 								</div>
 							</div>
@@ -295,28 +291,16 @@
 							<div class="row">
 								<div class="col-sm-6">
 									<ul class="list-unstyled mb-0">
-										<li>
-											<a href="#!">Web Design</a>
-										</li>
-										<li>
-											<a href="#!">HTML</a>
-										</li>
-										<li>
-											<a href="#!">Freebies</a>
-										</li>
+										<li><a href="#!">Web Design</a></li>
+										<li><a href="#!">HTML</a></li>
+										<li><a href="#!">Freebies</a></li>
 									</ul>
 								</div>
 								<div class="col-sm-6">
 									<ul class="list-unstyled mb-0">
-										<li>
-											<a href="#!">JavaScript</a>
-										</li>
-										<li>
-											<a href="#!">CSS</a>
-										</li>
-										<li>
-											<a href="#!">Tutorials</a>
-										</li>
+										<li><a href="#!">JavaScript</a></li>
+										<li><a href="#!">CSS</a></li>
+										<li><a href="#!">Tutorials</a></li>
 									</ul>
 								</div>
 							</div>
@@ -335,26 +319,16 @@
 		<!-- Footer-->
 		<footer class="py-3 my-4">
 			<ul class="nav justify-content-center border-bottom pb-3 mb-3">
-				<li class="nav-item">
-					<a class="nav-link px-2 text-muted" href="#">Home</a>
-				</li>
-				<li class="nav-item">
-					<a class="nav-link px-2 text-muted" href="#">Features</a>
-				</li>
-				<li class="nav-item">
-					<a class="nav-link px-2 text-muted" href="#">Pricing</a>
-				</li>
-				<li class="nav-item">
-					<a class="nav-link px-2 text-muted" href="#">FAQs</a>
-				</li>
-				<li class="nav-item">
-					<a class="nav-link px-2 text-muted" href="#">About</a>
-				</li>
+				<li class="nav-item"><a class="nav-link px-2 text-muted" href="#">Home</a></li>
+				<li class="nav-item"><a class="nav-link px-2 text-muted" href="#">Features</a></li>
+				<li class="nav-item"><a class="nav-link px-2 text-muted" href="#">Pricing</a></li>
+				<li class="nav-item"><a class="nav-link px-2 text-muted" href="#">FAQs</a></li>
+				<li class="nav-item"><a class="nav-link px-2 text-muted" href="#">About</a></li>
 			</ul>
 			<p class="text-center text-muted">&copy; 2023 PiruBlog</p>
 		</footer>
 
 		<!-- Core theme JS-->
-		<script src="js/app.js"></script>
+		<script src="assets/js/app.js"></script>
 	</body>
 </html>

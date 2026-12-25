@@ -2,16 +2,16 @@
 <html lang="en">
 	<head>
 		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 		<meta name="description" content="">
 		<meta name="author" content="">
-		<title>Indes | PiruBlog</title>
+		<title>Gallery | PiruBlog</title>
 
 		<!-- Favicon-->
-		<link rel="apple-touch-icon" sizes="180x180" href="img/favicon/apple-touch-icon.png">
-		<link rel="icon" type="image/png" sizes="32x32" href="img/favicon/favicon-32x32.png">
-		<link rel="icon" type="image/png" sizes="16x16" href="img/favicon/favicon-16x16.png">
-		<link rel="manifest" href="img/favicon/site.webmanifest">
+		<link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png">
+		<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png">
+		<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png">
+		<link rel="manifest" href="assets/img/favicon/site.webmanifest">
 
 		<!-- Google Font-->
 		<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,30 +19,18 @@
 		<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&amp;family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&amp;display=swap" rel="stylesheet">
 
 		<!-- Core theme CSS (includes Bootstrap)-->
-		<link href="css/app.css" rel="stylesheet">
+		<link href="assets/css/app.css" rel="stylesheet">
+		<link href="assets/plugin/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
 	</head>
 	<body>
 		<header class="container my-4">
 			<div class="row align-items-center">
 				<div class="col-3">
-					<div class="d-lg-none">
-						<button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-main" aria-controls="navbar-main" aria-expanded="false" aria-label="Toggle navigation">
-							<i class="fa fa-bars"></i>
-						</button>
-					</div>
 					<div class="d-lg-inline-block d-none">
-						<button class="btn btn-facebook me-1">
-							<i class="fa fa-facebook"></i>
-						</button>
-						<button class="btn btn-twitter me-1">
-							<i class="fa fa-twitter"></i>
-						</button>
-						<button class="btn btn-instagram me-1">
-							<i class="fa fa-instagram"></i>
-						</button>
-						<button class="btn btn-youtube me-1">
-							<i class="fa fa-youtube"></i>
-						</button>
+						<button class="btn btn-facebook me-1"><i class="bi bi-facebook"></i></button>
+						<button class="btn btn-twitter me-1"><i class="bi bi-twitter"></i></button>
+						<button class="btn btn-instagram me-1"><i class="bi bi-instagram"></i></button>
+						<button class="btn btn-youtube me-1"><i class="bi bi-youtube"></i></button>
 					</div>
 				</div>
 				<div class="col-6">
@@ -106,72 +94,59 @@
 		</header>
 
 		<!-- Responsive navbar-->
-		<nav class="navbar navbar-expand-lg bg-body">
-			<div class="container justify-content-center">
-				<div class="d-lg-none navbar-brand">Menu</div>
+		<nav class="navbar navbar-expand-lg bg-body blog-navbar">
+			<div class="container"><a class="navbar-brand d-lg-none fw-semibold" href="index.html"><i class="bi bi-journal-richtext me-2"></i>Menu</a>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-main" aria-controls="navbar-main" aria-expanded="false" aria-label="Toggle navigation"><i class="bi bi-list fs-4"></i></button>
 				<div class="collapse navbar-collapse justify-content-between" id="navbar-main">
-					<ul class="navbar-nav">
-						<li class="nav-item">
-							<a class="nav-link active" href="index.html">
-								<i class="fa fa-home me-1"></i>Home
-							</a>
+					<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+						<li class="nav-item"><a class="nav-link active" href="index.html"><i class="bi bi-house"></i><span>Home</span></a></li>
+						<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false"><span><i class="bi bi-file-earmark-text me-1"></i>Articles</span></a>
+							<ul class="dropdown-menu">
+								<li><a class="dropdown-item" href="home_blog.html"><i class="bi bi-grid"></i>All Articles</a></li>
+								<li><a class="dropdown-item" href="home_post.html"><i class="bi bi-file-text"></i>Single Post</a></li>
+								<li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle" href="#" role="button" aria-expanded="false"><span><i class="bi bi-tags me-1"></i>Categories</span></a>
+									<ul class="dropdown-menu">
+										<li><a class="dropdown-item" href="home_category.html"><i class="bi bi-palette"></i>Web Design</a></li>
+										<li><a class="dropdown-item" href="home_category.html"><i class="bi bi-filetype-js"></i>JavaScript</a></li>
+										<li><a class="dropdown-item" href="home_category.html"><i class="bi bi-filetype-html"></i>HTML &amp; CSS</a></li>
+										<li><a class="dropdown-item" href="home_category.html"><i class="bi bi-book"></i>Tutorials</a></li>
+									</ul>
+								</li>
+								<li>
+									<hr class="dropdown-divider">
+								</li>
+								<li><a class="dropdown-item" href="home_search.html"><i class="bi bi-search"></i>Search</a></li>
+							</ul>
 						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="dash_dashboard.html">
-								<i class="fa fa-circle me-1"></i>Dashboard
-							</a>
+						<li class="nav-item"><a class="nav-link" href="home_gallery.html"><i class="bi bi-images"></i><span>Gallery</span></a></li>
+						<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false"><span><i class="bi bi-collection me-1"></i>Pages</span></a>
+							<ul class="dropdown-menu">
+								<li><a class="dropdown-item" href="home_page.html"><i class="bi bi-info-circle"></i>About</a></li>
+								<li><a class="dropdown-item" href="home_login.html"><i class="bi bi-box-arrow-in-right"></i>Membership</a></li>
+								<li><a class="dropdown-item" href="home_profile.html"><i class="bi bi-person-gear"></i>Profile Settings</a></li>
+								<li>
+									<hr class="dropdown-divider">
+								</li>
+								<li><a class="dropdown-item" href="dash_dashboard.html"><i class="bi bi-speedometer2"></i>Dashboard</a></li>
+							</ul>
 						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="home_login.html">
-								<i class="fa fa-circle me-1"></i>Login
-							</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="home_post.html">
-								<i class="fa fa-circle me-1"></i>Post
-							</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="home_gallery.html">
-								<i class="fa fa-images me-1"></i>Gallery
-							</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="home_blog.html">
-								<i class="fa fa-list me-1"></i>Articles
-							</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="home_contact.html">
-								<i class="fa fa-circle me-1"></i>Contact
-							</a>
-						</li>
+						<li class="nav-item"><a class="nav-link" href="home_contact.html"><i class="bi bi-envelope"></i><span>Contact</span></a></li>
 					</ul>
-					<ul class="navbar-nav">
-						<li class="nav-item dropdown">
-							<a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
-								<img class="avatar img-fluid rounded me-1" src="https://dummyimage.com/50x50/d63384/fff.jpg" alt="Charles Hall">
-								<span>Pirulug</span>
-							</a>
-							<div class="dropdown-menu dropdown-menu-end">
-								<a class="dropdown-item" href="pages-profile.html">
-									<i class="align-middle me-1" data-feather="user"></i> Profile
-								</a>
-								<a class="dropdown-item" href="#">
-									<i class="align-middle me-1" data-feather="pie-chart"></i> Analytics
-								</a>
-								<div class="dropdown-divider"></div>
-								<a class="dropdown-item" href="pages-settings.html">
-									<i class="align-middle me-1" data-feather="settings"></i> Settings &amp; Privacy
-								</a>
-								<a class="dropdown-item" href="#">
-									<i class="align-middle me-1" data-feather="help-circle"></i> Help Center
-								</a>
-								<div class="dropdown-divider"></div>
-								<a class="dropdown-item" href="#">
-									<i class="align-middle me-1" data-feather="log-out"></i>Log out
-								</a>
-							</div>
+					<ul class="navbar-nav ms-lg-auto">
+						<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><span class="d-inline-flex align-items-center"><img class="avatar img-fluid rounded me-2" src="https://dummyimage.com/50x50/d63384/fff.jpg" alt="Pirulug"><span>Pirulug</span></span></a>
+							<ul class="dropdown-menu dropdown-menu-end">
+								<li><a class="dropdown-item" href="home_profile.html"><i class="bi bi-person"></i>Profile</a></li>
+								<li><a class="dropdown-item" href="dash_dashboard.html"><i class="bi bi-speedometer2"></i>Dashboard</a></li>
+								<li>
+									<hr class="dropdown-divider">
+								</li>
+								<li><a class="dropdown-item" href="dash_settings.html"><i class="bi bi-gear"></i>Settings &amp; Privacy</a></li>
+								<li><a class="dropdown-item" href="home_contact.html"><i class="bi bi-question-circle"></i>Help Center</a></li>
+								<li>
+									<hr class="dropdown-divider">
+								</li>
+								<li><a class="dropdown-item" href="sign-in.html"><i class="bi bi-box-arrow-right"></i>Log out</a></li>
+							</ul>
 						</li>
 					</ul>
 				</div>
@@ -185,20 +160,15 @@
 				<!-- Blog entries-->
 				<div class="col-lg-8">
 					<div class="card">
-						<div class="card-header">
-							<i class="fa fa-images"></i> Gallery
-						</div>
+						<div class="card-header"><i class="bi bi-images"></i> Gallery</div>
 						<div class="card-body">
 							<div class="row">
 								<div class="col-md-4 mb-3" data-bs-toggle="modal" data-bs-target="#p2">
-									<div class="card shadow-sm">
-										<img src="https://dummyimage.com/850x350/dee2e6/6c757d.jpg" alt="zxc" style="width: 100%; height: 180px;">
+									<div class="card"><img src="https://dummyimage.com/850x350/dee2e6/6c757d.jpg" alt="Sample Image" style="width: 100%; height: 180px;">
 										<div class="card-body">
-											<h6 class="card-title">zxc</h6>
+											<h6 class="card-title">Sample Image</h6>
 											<div class="d-flex justify-content-between align-items-center">
-												<button class="btn btn-sm btn-outline-secondary col-12" type="button" data-bs-toggle="modal" data-bs-target="#p2">
-													<i class="fas fa-info-circle"></i> Details
-												</button>
+												<button class="btn btn-sm btn-outline-secondary col-12" type="button" data-bs-toggle="modal" data-bs-target="#p2"><i class="bi bi-info-circle"></i> Details</button>
 											</div>
 										</div>
 									</div>
@@ -207,27 +177,21 @@
 									<div class="modal-dialog modal-lg">
 										<div class="modal-content">
 											<div class="modal-header">
-												<h5 class="modal-title">zxc</h5>
+												<h5 class="modal-title">Sample Image</h5>
 												<button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
 											</div>
-											<div class="modal-body">
-												<img src="https://dummyimage.com/850x350/dee2e6/6c757d.jpg" width="100%" height="auto" alt="zxc">
-												<br>
-												<br>
-												<p>zxc</p>
+											<div class="modal-body"><img src="https://dummyimage.com/850x350/dee2e6/6c757d.jpg" width="100%" height="auto" alt="Sample Image"><br><br>
+												<p>A sample gallery image with a brief description.</p>
 											</div>
 										</div>
 									</div>
 								</div>
 								<div class="col-md-4 mb-3" data-bs-toggle="modal" data-bs-target="#p1">
-									<div class="card shadow-sm">
-										<img src="https://dummyimage.com/850x350/dee2e6/6c757d.jpg" alt="1" style="width: 100%; height: 180px;">
+									<div class="card"><img src="https://dummyimage.com/850x350/dee2e6/6c757d.jpg" alt="Gallery Item 1" style="width: 100%; height: 180px;">
 										<div class="card-body">
-											<h6 class="card-title">1</h6>
+											<h6 class="card-title">Gallery Item 1</h6>
 											<div class="d-flex justify-content-between align-items-center">
-												<button class="btn btn-sm btn-outline-secondary col-12" type="button" data-bs-toggle="modal" data-bs-target="#p1">
-													<i class="fas fa-info-circle"></i> Details
-												</button>
+												<button class="btn btn-sm btn-outline-secondary col-12" type="button" data-bs-toggle="modal" data-bs-target="#p1"><i class="bi bi-info-circle"></i> Details</button>
 											</div>
 										</div>
 									</div>
@@ -236,13 +200,10 @@
 									<div class="modal-dialog modal-lg">
 										<div class="modal-content">
 											<div class="modal-header">
-												<h5 class="modal-title">1</h5>
+												<h5 class="modal-title">Gallery Item 1</h5>
 												<button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
 											</div>
-											<div class="modal-body">
-												<img src="https://dummyimage.com/850x350/dee2e6/6c757d.jpg" width="100%" height="auto" alt="1">
-												<br>
-												<br>
+											<div class="modal-body"><img src="https://dummyimage.com/850x350/dee2e6/6c757d.jpg" width="100%" height="auto" alt="Gallery Item 1"><br><br>
 												<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ornare sem tempor massa volutpat, quis varius urna placerat. Aliquam erat volutpat. Suspendisse lorem odio, imperdiet ut elit vitae, dignissim pretium odio. Pellentesque ac rutrum lacus. Proin nec nunc quis enim suscipit scelerisque ut eu velit. Sed eu lobortis lorem. Quisque ac dolor mattis, malesuada metus id, accumsan lorem. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
 											</div>
 										</div>
@@ -274,28 +235,16 @@
 							<div class="row">
 								<div class="col-sm-6">
 									<ul class="list-unstyled mb-0">
-										<li>
-											<a href="#!">Web Design</a>
-										</li>
-										<li>
-											<a href="#!">HTML</a>
-										</li>
-										<li>
-											<a href="#!">Freebies</a>
-										</li>
+										<li><a href="#!">Web Design</a></li>
+										<li><a href="#!">HTML</a></li>
+										<li><a href="#!">Freebies</a></li>
 									</ul>
 								</div>
 								<div class="col-sm-6">
 									<ul class="list-unstyled mb-0">
-										<li>
-											<a href="#!">JavaScript</a>
-										</li>
-										<li>
-											<a href="#!">CSS</a>
-										</li>
-										<li>
-											<a href="#!">Tutorials</a>
-										</li>
+										<li><a href="#!">JavaScript</a></li>
+										<li><a href="#!">CSS</a></li>
+										<li><a href="#!">Tutorials</a></li>
 									</ul>
 								</div>
 							</div>
@@ -314,26 +263,16 @@
 		<!-- Footer-->
 		<footer class="py-3 my-4">
 			<ul class="nav justify-content-center border-bottom pb-3 mb-3">
-				<li class="nav-item">
-					<a class="nav-link px-2 text-muted" href="#">Home</a>
-				</li>
-				<li class="nav-item">
-					<a class="nav-link px-2 text-muted" href="#">Features</a>
-				</li>
-				<li class="nav-item">
-					<a class="nav-link px-2 text-muted" href="#">Pricing</a>
-				</li>
-				<li class="nav-item">
-					<a class="nav-link px-2 text-muted" href="#">FAQs</a>
-				</li>
-				<li class="nav-item">
-					<a class="nav-link px-2 text-muted" href="#">About</a>
-				</li>
+				<li class="nav-item"><a class="nav-link px-2 text-muted" href="#">Home</a></li>
+				<li class="nav-item"><a class="nav-link px-2 text-muted" href="#">Features</a></li>
+				<li class="nav-item"><a class="nav-link px-2 text-muted" href="#">Pricing</a></li>
+				<li class="nav-item"><a class="nav-link px-2 text-muted" href="#">FAQs</a></li>
+				<li class="nav-item"><a class="nav-link px-2 text-muted" href="#">About</a></li>
 			</ul>
 			<p class="text-center text-muted">&copy; 2023 PiruBlog</p>
 		</footer>
 
 		<!-- Core theme JS-->
-		<script src="js/app.js"></script>
+		<script src="assets/js/app.js"></script>
 	</body>
 </html>
