@@ -1,4 +1,4 @@
-extends ../layouts/dashboard
+extends ../../layouts/dashboard
 
 append config
   -pageName = 'Menu'
@@ -10,7 +10,7 @@ block content
     .card-body
       .d-grid
         a.btn.btn-primary(href='dash_add_menu.html')
-          i.fa.fa-edit
+          i.bi.bi-pencil-square
           |  Add Menu
         
       .table-responsive.mt-3
@@ -25,81 +25,81 @@ block content
             tr
               td 1
               td
-                i.fa.fa-home
+                i.bi.bi-house
                 |  Home
               td index.php
               td
                 a.btn.btn-secondary.btn-sm(href='?down-id=1' title='Move Down')
-                  i.fa.fa-arrow-down
+                  i.bi.bi-arrow-down
                 a.btn.btn-primary.btn-sm(href='?edit-id=1')
-                  i.fa.fa-edit
+                  i.bi.bi-pencil-square
                   |  Edit
                 a.btn.btn-danger.btn-sm(href='?delete-id=1')
-                  i.fa.fa-trash
+                  i.bi.bi-trash
                   |  Delete
             tr
               td 2
               td
-                i.fa.fa-info-circle
+                i.bi.bi-info-circle
                 |  About
               td page.php?id=1
               td
                 a.btn.btn-secondary.btn-sm(href='?up-id=2' title='Move Up')
-                  i.fa.fa-arrow-up
+                  i.bi.bi-arrow-up
                 a.btn.btn-secondary.btn-sm(href='?down-id=2' title='Move Down')
-                  i.fa.fa-arrow-down
+                  i.bi.bi-arrow-down
                 a.btn.btn-primary.btn-sm(href='?edit-id=2')
-                  i.fa.fa-edit
+                  i.bi.bi-pencil-square
                   |  Edit
                 a.btn.btn-danger.btn-sm(href='?delete-id=2')
-                  i.fa.fa-trash
+                  i.bi.bi-trash
                   |  Delete
             tr
               td 3
               td
-                i.fa.fa-images
+                i.bi.bi-images
                 |  Gallery
               td gallery.php
               td
                 a.btn.btn-secondary.btn-sm(href='?up-id=3' title='Move Up')
-                  i.fa.fa-arrow-up
+                  i.bi.bi-arrow-up
                 a.btn.btn-secondary.btn-sm(href='?down-id=3' title='Move Down')
-                  i.fa.fa-arrow-down
+                  i.bi.bi-arrow-down
                 a.btn.btn-primary.btn-sm(href='?edit-id=3')
-                  i.fa.fa-edit
+                  i.bi.bi-pencil-square
                   |  Edit
                 a.btn.btn-danger.btn-sm(href='?delete-id=3')
-                  i.fa.fa-trash
+                  i.bi.bi-trash
                   |  Delete
             tr
               td 4
               td
-                i.fa.fa-list
+                i.bi.bi-list
                 |  Articles
               td blog.php
               td
                 a.btn.btn-secondary.btn-sm(href='?up-id=4' title='Move Up')
-                  i.fa.fa-arrow-up
+                  i.bi.bi-arrow-up
                 a.btn.btn-secondary.btn-sm(href='?down-id=4' title='Move Down')
-                  i.fa.fa-arrow-down
+                  i.bi.bi-arrow-down
                 a.btn.btn-primary.btn-sm(href='?edit-id=4')
-                  i.fa.fa-edit
+                  i.bi.bi-pencil-square
                   |  Edit
                 a.btn.btn-danger.btn-sm(href='?delete-id=4')
-                  i.fa.fa-trash
+                  i.bi.bi-trash
                   |  Delete
             tr
               td 5
               td
-                i.fa.fa-envelope
+                i.bi.bi-envelope
                 |  Contact
               td contact.php
               td
                 a.btn.btn-secondary.btn-sm(href='?up-id=5' title='Move Up')
-                  i.fa.fa-arrow-up
+                  i.bi.bi-arrow-up
                 a.btn.btn-primary.btn-sm(href='?edit-id=5')
-                  i.fa.fa-edit
+                  i.bi.bi-pencil-square
                   |  Edit
                 a.btn.btn-danger.btn-sm(href='?delete-id=5')
-                  i.fa.fa-trash
+                  i.bi.bi-trash
                   |  Delete

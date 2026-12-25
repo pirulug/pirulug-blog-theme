@@ -1,4 +1,4 @@
-extends ../layouts/dashboard
+extends ../../layouts/dashboard
 
 append config
   -pageName = 'Users'
@@ -14,7 +14,7 @@ block content
           thead
             tr
               th Username
-              th E-Mail
+              th Email
               th Role
               th Actions
           tbody
@@ -28,16 +28,16 @@ block content
                   span.badge.bg-danger Admin
               td
                 a.btn.btn-primary.btn-sm(href='?edit-id=2')
-                  i.fa.fa-edit
+                  i.bi.bi-pencil-square
                   |  Edit
                 a.btn.btn-danger.btn-sm(href='?delete-id=2')
-                  i.fa.fa-trash
+                  i.bi.bi-trash
                   |  Delete
       nav
         ul.pagination.justify-content-center
           li.page-item
             a.page-link(href='#') 
-              i.fa.fa-angle-left
+              i.bi.bi-chevron-left
           li.page-item
             a.page-link.active(href='#') 1
           li.page-item
@@ -46,6 +46,6 @@ block content
             a.page-link(href='#') 3
           li.page-item
             a.page-link(href='#') 
-              i.fa.fa-angle-right
+              i.bi.bi-chevron-right
 
 block scripts 

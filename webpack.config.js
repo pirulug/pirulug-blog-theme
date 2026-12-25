@@ -1,8 +1,6 @@
-const Webpack = require("webpack");
 const Path = require("path");
-const Fs = require("fs");
-const HtmlWebpackPlugin = require("html-webpack-plugin");
-const BeautifyHtmlWebpackPlugin = require("@sumotto/beautify-html-webpack-plugin");
+const PugWebpackPlugin = require("./scripts/pug-webpack-plugin");
+const BeautifyHtmlWebpackPlugin = require("./scripts/beautify-html-webpack-plugin");
 const TerserPlugin = require("terser-webpack-plugin");
 const MiniCssExtractPlugin = require("mini-css-extract-plugin");
 const CssMinimizerPlugin = require("css-minimizer-webpack-plugin");
@@ -15,10 +13,7 @@ const opts = {
 };
 
 // PUG
-const PAGES_DIR = `${Path.resolve(__dirname, "src")}/view/pages`;
-const PAGES = Fs.readdirSync(PAGES_DIR).filter((fileName) =>
-  fileName.endsWith(".pug")
-);
+const PAGES_DIR = Path.resolve(__dirname, "src", "view", "pages");
 
 module.exports = {
   entry: {
@@ -61,35 +56,17 @@ module.exports = {
         { from: "src/img", to: "img" },
       ],
     }),
-    // Cargar paginas de .pug
-    ...PAGES.map(
-      (page) =>
-        new HtmlWebpackPlugin({
-          template: `${PAGES_DIR}/${page}`,
-          filename: `./${page.replace(/\.pug/, ".html")}`,
-          minify: {
-            collapseWhitespace: false,
-            keepClosingSlash: false,
-            removeComments: false,
-            removeRedundantAttributes: false,
-            removeScriptTypeAttributes: false,
-            removeStyleLinkTypeAttributes: false,
-            useShortDoctype: false,
-            preventAttributesEscaping: false,
-          },
-          inject: false,
-        })
-    ),
-    // Beautify
+    // Compilar paginas .pug
+    new PugWebpackPlugin({
+      pagesDir: PAGES_DIR,
+      pugOptions: {
+        pretty: "\t",
+      },
+    }),
+    // Beautify HTML
     new BeautifyHtmlWebpackPlugin({
-      end_with_newline: true,
-      indent_size: 2,
-      indent_with_tabs: true,
-      indent_inner_html: true,
-      preserve_newlines: true,
-      extra_liners: ["!--"],
-      unformatted: [],
-      inline: [],
+      endWithNewline: true,
+      extraLinersBeforeComments: true,
     }),
   ],
   module: {
@@ -112,7 +89,20 @@ module.exports = {
           MiniCssExtractPlugin.loader,
           "css-loader",
           "postcss-loader",
-          "sass-loader",
+          {
+            loader: "sass-loader",
+            options: {
+              sassOptions: {
+                quietDeps: true,
+                silenceDeprecations: [
+                  "import",
+                  "global-builtin",
+                  "color-functions",
+                  "if-function",
+                ],
+              },
+            },
+          },
         ],
       },
       // Load fonts
@@ -130,11 +120,6 @@ module.exports = {
         generator: {
           filename: "img/[name][ext]",
         },
-      },
-      // Pug
-      {
-        test: /\.pug$/,
-        use: ["pug-loader?{pretty:true}"],
       },
     ],
   },

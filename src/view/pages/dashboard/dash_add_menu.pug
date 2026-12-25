@@ -1,4 +1,4 @@
-extends ../layouts/dashboard
+extends ../../layouts/dashboard
 
 append config
   -pageName = 'Menu'
@@ -16,7 +16,7 @@ block content
           label Path (Link)
           input.form-control(name='path' value='' type='text' required='')
         p
-          label Font Awesome Icon
+          label Bootstrap Icon
           input.form-control(name='fa_icon' value='' type='text')
         .form-actions
           input.btn.btn-primary.col-12(type='submit' name='add' value='Add')

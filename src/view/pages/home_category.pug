@@ -1,8 +1,8 @@
 extends ../layouts/blog
 
 append config
-  -pageName = 'Indes'
-  -pageUrl = 'indes'
+  -pageName = 'Category'
+  -pageUrl = 'home_category'
 
 block aside
   include ../includes/blog-aside
@@ -10,32 +10,32 @@ block aside
 block content
   .card
     .card-header
-      i.far.fa-file-alt
+      i.bi.bi-file-earmark-text
       |  Blog -
       |       Site News
     .card-body
-      .card.shadow-sm
+      .card
         a(href='post.php?id=2')
-          img(src='uploads/posts/image_k92h4j367twu0fdg1rys85e.jpg' alt='asd' style='width: 100%; height: 225px;')
+          img(src='uploads/posts/image_k92h4j367twu0fdg1rys85e.jpg' alt='Sample Post Title' style='width: 100%; height: 225px;')
         .card-body
           a(href='post.php?id=2')
-            h5.card-title asd
+            h5.card-title Sample Post Title
           .d-flex.justify-content-between.align-items-center
             a(href='category.php?id=1')
               span.badge.bg-primary Site News
             small
-              i.fas.fa-comments
+              i.bi.bi-chat-dots
               |  Comments: 
               a.blog-comments(href='post.php?id=2#comments')
                 b 6
           p.card-text
-            | Fatal error: Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near
+            | Discover the latest updates, improvements, and announcements from our team. Read the full article for all the details and upcoming features.
           .d-flex.justify-content-between.align-items-center
             b
-              i.fas.fa-user-edit
+              i.bi.bi-person
               |  admin
             small.text-muted
-              i.far.fa-calendar-alt
+              i.bi.bi-calendar3
               |  28.02.2023, 02:51
       br
       center

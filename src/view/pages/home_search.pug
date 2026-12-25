@@ -1,8 +1,8 @@
 extends ../layouts/blog
 
 append config
-  -pageName = 'Indes'
-  -pageUrl = 'indes'
+  -pageName = 'Search'
+  -pageUrl = 'home_search'
   
 block aside
   include ../includes/blog-aside
@@ -10,45 +10,45 @@ block aside
 block content
   .card
     .card-header
-      i.fas.fa-search
+      i.bi.bi-search
       |  Search
     .card-body
       .alert.alert-success 2 results found.
-      .card.shadow-sm
+      .card
         a(href='post.php?id=2')
-          img(src='uploads/posts/image_k92h4j367twu0fdg1rys85e.jpg' alt='asd' style='width: 100%; height: 225px;')
+          img(src='uploads/posts/image_k92h4j367twu0fdg1rys85e.jpg' alt='Sample Post Title' style='width: 100%; height: 225px;')
         .card-body
           a(href='post.php?id=2')
-            h5.card-title asd
+            h5.card-title Sample Post Title
           .d-flex.justify-content-between.align-items-center
             a(href='category.php?id=1')
               span.badge.bg-primary Site News
             small
-              i.fas.fa-comments
+              i.bi.bi-chat-dots
               |  Comments: 
               a.blog-comments(href='post.php?id=2#comments')
                 b 6
           p.card-text
-            | Fatal error: Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near
+            | Discover the latest updates, improvements, and announcements from our team. Read the full article for all the details and upcoming features.
           .d-flex.justify-content-between.align-items-center
             b
-              i.fas.fa-user-edit
+              i.bi.bi-person
               |  admin
             small.text-muted
-              i.far.fa-calendar-alt
+              i.bi.bi-calendar3
               |  28.02.2023, 02:51
       br
-      .card.shadow-sm
+      .card
         a(href='post.php?id=1')
-          img(src='uploads/posts/image_khefjw0dg49r731u2y6t85s.jpg' alt='Titulo 1' style='width: 100%; height: 225px;')
+          img(src='uploads/posts/image_khefjw0dg49r731u2y6t85s.jpg' alt='Sample Post Title 1' style='width: 100%; height: 225px;')
         .card-body
           a(href='post.php?id=1')
-            h5.card-title Titulo 1
+            h5.card-title Sample Post Title 1
           .d-flex.justify-content-between.align-items-center
             a(href='category.php?id=3')
-              span.badge.bg-primary Html
+              span.badge.bg-primary HTML
             small
-              i.fas.fa-comments
+              i.bi.bi-chat-dots
               |  Comments: 
               a.blog-comments(href='post.php?id=1#comments')
                 b 3
@@ -56,10 +56,10 @@ block content
             | Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ornare sem tempor massa volutpat, quis varius urna placerat. Aliquam erat volutpat. Suspendisse lorem odio, imperdiet ut elit vitae, dignissim pretium odio. Pellentesque ac rutrum lacus. Proin nec nunc quis enim suscipit scelerisque ut eu velit. Sed eu lobortis lorem. Quisque ac dolor mattis, malesuada metus id, accumsan lorem. ...
           .d-flex.justify-content-between.align-items-center
             b
-              i.fas.fa-user-edit
+              i.bi.bi-person
               |  admin
             small.text-muted
-              i.far.fa-calendar-alt
+              i.bi.bi-calendar3
               |  28.02.2023, 02:52
       br
       center

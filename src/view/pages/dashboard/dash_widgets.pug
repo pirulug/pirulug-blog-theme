@@ -1,4 +1,4 @@
-extends ../layouts/dashboard
+extends ../../layouts/dashboard
 
 append config
   -pageName = 'Widgets'
@@ -11,7 +11,7 @@ block content
     .card-body
       .d-grid
         a.btn.btn-primary(href='dash_add_widget.html')
-          i.fa.fa-edit
+          i.bi.bi-pencil-square
           |  Add Widget
       
       .table-responsive.mt-3
@@ -25,10 +25,10 @@ block content
               td Text Widget
               td
                 a.btn.btn-primary.btn-sm(href='?edit-id=1')
-                  i.fa.fa-edit
+                  i.bi.bi-pencil-square
                   |  Edit
                 a.btn.btn-danger.btn-sm(href='?delete-id=1')
-                  i.fa.fa-trash
+                  i.bi.bi-trash
                   |  Delete
 
 

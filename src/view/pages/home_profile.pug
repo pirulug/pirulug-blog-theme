@@ -1,8 +1,8 @@
 extends ../layouts/blog
 
 append config
-  -pageName = 'Indes'
-  -pageUrl = 'indes'
+  -pageName = 'Profile Settings'
+  -pageUrl = 'home_profile'
 
 block aside
   include ../includes/blog-aside
@@ -10,22 +10,22 @@ block aside
 block content
   .card
     .card-header
-      i.fas.fa-cog
+      i.bi.bi-gear
       |  Profile Settings
     .card-body
       form(method='post' action='' enctype='multipart/form-data')
         label(for='username')
-          i.fa.fa-user
+          i.bi.bi-person
           |  Username:
         input#username.form-control(type='text' name='username' value='admin' required='')
         br
         label(for='email')
-          i.fa.fa-envelope
-          |  E-Mail Address:
+          i.bi.bi-envelope
+          |  Email Address:
         input#email.form-control(type='email' name='email' value='admin@gmail.com' required='')
         br
         label(for='avatar')
-          i.fa.fa-image
+          i.bi.bi-image
           |  Avatar:
         center
           img(src='uploads/avatars/admin.png' width='12%')
@@ -34,10 +34,10 @@ block content
         br
         br
         label(for='name')
-          i.fa.fa-key
+          i.bi.bi-key
           |  Password:
         input#name.form-control(type='password' name='password' value='')
-        i Fill this field only if you want to change your password.
+        i Only fill in this field if you want to change your password.
         br
         br
         input.btn.btn-primary.col-12(type='submit' name='save' value='Save')

@@ -1,4 +1,4 @@
-extends ../layouts/dashboard
+extends ../../layouts/dashboard
 
 append config
   -pageName = 'Gallery'
@@ -12,7 +12,7 @@ block content
 
       .d-grid
         a.btn.btn-primary(href='dash_add_image.html')
-          i.fa.fa-edit
+          i.bi.bi-pencil-square
           |  Add Image
 
       .table-responsive
@@ -28,26 +28,26 @@ block content
               td
                 center
                   img(src='https://dummyimage.com/150x150/d63384/fff.jpg' width='100px' height='75px')
-              td 1
+              td Gallery Item 1
               td Yes
               td
                 a.btn.btn-primary.btn-sm(href='?edit-id=1')
-                  i.fa.fa-edit
+                  i.bi.bi-pencil-square
                   |  Edit
                 a.btn.btn-danger.btn-sm(href='?delete-id=1')
-                  i.fa.fa-trash
+                  i.bi.bi-trash
                   |  Delete
             tr.even
               td
                 center
                   img(src='https://dummyimage.com/150x150/d63384/fff.jpg' width='100px' height='75px')
-              td zxc
+              td Sample Image
               td Yes
               td
                 a.btn.btn-primary.btn-sm(href='?edit-id=2')
-                  i.fa.fa-edit
+                  i.bi.bi-pencil-square
                   |  Edit
                 a.btn.btn-danger.btn-sm(href='?delete-id=2')
-                  i.fa.fa-trash
+                  i.bi.bi-trash
                   |  Delete
 

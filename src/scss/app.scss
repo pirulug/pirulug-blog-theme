@@ -34,16 +34,11 @@
 // Theme utilities
 
 // Theme plugins
-// FontAwesome
-$fa-font-path: "~@fortawesome/fontawesome-free/webfonts";
-@import "~@fortawesome/fontawesome-free/scss/fontawesome";
-@import "~@fortawesome/fontawesome-free/scss/regular";
-@import "~@fortawesome/fontawesome-free/scss/solid";
-@import "~@fortawesome/fontawesome-free/scss/brands";
-@import "~@fortawesome/fontawesome-free/scss/v4-shims";
+// Bootstrap Icons
+$bootstrap-icons-font-dir: "bootstrap-icons/font/fonts";
+@import "~bootstrap-icons/font/bootstrap-icons";
 
-// Simplebar
-@import "~simplebar/dist/simplebar";
+// Simplebar (imported in src/js/app.js)
 
 // Flatpickr
 @import "~flatpickr/dist/flatpickr";

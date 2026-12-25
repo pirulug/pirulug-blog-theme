@@ -1,7 +1,7 @@
-extends ../layouts/dashboard
+extends ../../layouts/dashboard
 
 append config
-  -pageName = 'Post'
+  -pageName = 'Posts'
   -pageUrl = 'dash_posts'
 
 block content
@@ -9,7 +9,7 @@ block content
     h6.card-header Posts
     .card-body
       a.btn.btn-primary.col-12(href='dash_add_post.html')
-        i.fa.fa-edit
+        i.bi.bi-pencil-square
         |  Add Post
 
 
@@ -30,25 +30,25 @@ block content
                 center
                   img(src='https://dummyimage.com/850x350/dee2e6/6c757d.jpg' width='45px' height='45px')
               td
-                | Titulo 1 
+                | Sample Post Title 1 
                 span.badge.bg-primary Featured
               td admin
               td.sorting_1 28.02.2023, 02:52
               td Yes
-              td Html
+              td HTML
               td
                 a.btn.btn-primary.btn-sm(href='?edit-id=1')
-                  i.fa.fa-edit
+                  i.bi.bi-pencil-square
                   |  Edit
                 a.btn.btn-danger.btn-sm(href='?delete-id=1')
-                  i.fa.fa-trash
+                  i.bi.bi-trash
                   |  Delete
             tr
               td
                 center
                   img(src='https://dummyimage.com/850x350/dee2e6/6c757d.jpg' width='45px' height='45px')
               td
-                | asd 
+                | Sample Post Title 
                 span.badge.bg-primary Featured
               td admin
               td.sorting_1 28.02.2023, 02:51
@@ -56,17 +56,17 @@ block content
               td Site News
               td
                 a.btn.btn-primary.btn-sm(href='?edit-id=2')
-                  i.fa.fa-edit
+                  i.bi.bi-pencil-square
                   |  Edit
                 a.btn.btn-danger.btn-sm(href='?delete-id=2')
-                  i.fa.fa-trash
+                  i.bi.bi-trash
                   |  Delete
 
-      nav(aria-label='Page navigation example')
+      nav(aria-label='Page navigation')
         ul.pagination.justify-content-center
           li.page-item
             a.page-link(href='#')
-              i.fa.fa-angle-left
+              i.bi.bi-chevron-left
           li.page-item
             a.page-link.active(href='#') 1
           li.page-item
@@ -75,7 +75,7 @@ block content
             a.page-link(href='#') 3
           li.page-item
             a.page-link(href='#')
-              i.fa.fa-angle-right
+              i.bi.bi-chevron-right
 
 
 block scripts 

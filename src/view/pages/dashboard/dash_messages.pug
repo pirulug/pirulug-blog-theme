@@ -1,4 +1,4 @@
-extends ../layouts/dashboard
+extends ../../layouts/dashboard
 
 append config
   -pageName = 'Messages'
@@ -13,19 +13,19 @@ block content
           thead
             tr
               th Name
-              th E-Mail
+              th Email
               th Date
               th Viewed
               th Actions
           tbody
             tr
-              td(colspan='5') No data available in table
+              td(colspan='5') No data available in the table.
   
       nav
         ul.pagination
           li.page-item
             a.page-link(href='#') 
-              i.fa.fa-angle-left
+              i.bi.bi-chevron-left
           li.page-item
             a.page-link.active(href='#') 1
           li.page-item
@@ -34,6 +34,6 @@ block content
             a.page-link(href='#') 3
           li.page-item
             a.page-link(href='#') 
-              i.fa.fa-angle-right
+              i.bi.bi-chevron-right
 
 block scripts 

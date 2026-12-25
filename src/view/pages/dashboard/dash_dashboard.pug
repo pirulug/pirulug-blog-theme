@@ -1,4 +1,4 @@
-extends ../layouts/dashboard
+extends ../../layouts/dashboard
 
 append config
   -pageName = 'Dashboard'
@@ -10,39 +10,39 @@ block content
     .card-body
       .text-center
         a.btn.btn-primary(href='add_post.php')
-          i.fa.fa-edit
+          i.bi.bi-pencil-square
           br
           | Write Post
         a.btn.btn-primary(href='settings.php')
-          i.fa.fa-cogs
+          i.bi.bi-gear
           br
           |  Settings
         a.btn.btn-primary(href='messages.php')
-          i.fa.fa-envelope
+          i.bi.bi-envelope
           br
           |  Messages
         a.btn.btn-primary(href='menu_editor.php')
-          i.fa.fa-bars
+          i.bi.bi-list
           br
           |  Menu Editor
         a.btn.btn-primary(href='add_page.php')
-          i.fa.fa-file-alt
+          i.bi.bi-file-earmark-text
           br
           |  Add Page
         a.btn.btn-primary(href='add_image.php')
-          i.fa.fa-camera-retro
+          i.bi.bi-camera
           br
           |  Add Image
         a.btn.btn-primary(href='widgets.php')
-          i.fa.fa-archive
+          i.bi.bi-archive
           br
           |  Widgets
         a.btn.btn-primary(href='upload_file.php')
-          i.fa.fa-upload
+          i.bi.bi-upload
           br
           |  Upload File
         a.btn.btn-primary(href='../index.php' target='_blank')
-          i.fa.fa-eye
+          i.bi.bi-eye
           br
           |  View Site
   
@@ -54,55 +54,55 @@ block content
           ul.list-group
             li.list-group-item.d-flex.justify-content-between.align-items-start
               a(href='posts.php')
-                i.fa.fa-list
+                i.bi.bi-list
                 |  Posts
               span.badge.bg-primary.rounded-pill
                 | 2
             li.list-group-item.d-flex.justify-content-between.align-items-start
               a(href='categories.php')
-                i.fa.fa-list-ol
+                i.bi.bi-list-ol
                 |  Categories
               span.badge.bg-primary.rounded-pill
                 | 5
             li.list-group-item.d-flex.justify-content-between.align-items-start
               a(href='comments.php')
-                i.fa.fa-comments
+                i.bi.bi-chat-dots
                 |  Comments
               span.badge.bg-primary.rounded-pill
                 | 9
             li.list-group-item.d-flex.justify-content-between.align-items-start
               a(href='gallery.php')
-                i.fa.fa-image
+                i.bi.bi-image
                 |  Images
               span.badge.bg-primary.rounded-pill
                 | 2
             li.list-group-item.d-flex.justify-content-between.align-items-start
               a(href='pages.php')
-                i.fa.fa-file-alt
+                i.bi.bi-file-earmark-text
                 |  Pages
               span.badge.bg-primary.rounded-pill
                 | 1
             li.list-group-item.d-flex.justify-content-between.align-items-start
               a(href='widgets.php')
-                i.fa.fa-archive
+                i.bi.bi-archive
                 |  Widgets
               span.badge.bg-primary.rounded-pill
                 | 1
             li.list-group-item.d-flex.justify-content-between.align-items-start
               a(href='files.php')
-                i.fa.fa-folder-open
+                i.bi.bi-folder2-open
                 |  Files
               span.badge.bg-primary.rounded-pill
                 | 15
             li.list-group-item.d-flex.justify-content-between.align-items-start
               a(href='messages.php')
-                i.fa.fa-envelope
+                i.bi.bi-envelope
                 |  Messages
               span.badge.bg-primary.rounded-pill
                 | 0
             li.list-group-item.d-flex.justify-content-between.align-items-start
               a(href='users.php')
-                i.fa.fa-users
+                i.bi.bi-people
                 |  Users
               span.badge.bg-primary.rounded-pill
                 | 1
@@ -125,5 +125,5 @@ block content
                 strong Status:
                 span.badge.bg-success Approved
                 p 
-                  i Lorem Ipsum es simplemente el texto de relleno de las imprentas y archivos de texto. 
+                  i Lorem ipsum is simply dummy text of the printing and typesetting industry.
 block scripts 

@@ -1,3 +1,4 @@
+import "simplebar/dist/simplebar.css";
 import "../scss/app.scss";
 
 // Bootstrap

@@ -1,8 +1,8 @@
 extends ../layouts/blog
 
 append config
-  -pageName = 'Indes'
-  -pageUrl = 'indes'
+  -pageName = 'Gallery'
+  -pageUrl = 'home_gallery'
 
 block aside
   include ../includes/blog-aside
@@ -10,47 +10,47 @@ block aside
 block content
   .card
     .card-header
-      i.fa.fa-images
+      i.bi.bi-images
       |  Gallery
     .card-body
       .row
         .col-md-4.mb-3(data-bs-toggle='modal' data-bs-target='#p2')
-          .card.shadow-sm
-            img(src='https://dummyimage.com/850x350/dee2e6/6c757d.jpg' alt='zxc' style='width: 100%; height: 180px;')
+          .card
+            img(src='https://dummyimage.com/850x350/dee2e6/6c757d.jpg' alt='Sample Image' style='width: 100%; height: 180px;')
             .card-body
-              h6.card-title zxc
+              h6.card-title Sample Image
               .d-flex.justify-content-between.align-items-center
                 button.btn.btn-sm.btn-outline-secondary.col-12(type='button' data-bs-toggle='modal' data-bs-target='#p2')
-                  i.fas.fa-info-circle
+                  i.bi.bi-info-circle
                   |  Details
         #p2.modal(tabindex='-1' role='dialog')
           .modal-dialog.modal-lg
             .modal-content
               .modal-header
-                h5.modal-title zxc
+                h5.modal-title Sample Image
                 button.btn-close(type='button' data-bs-dismiss='modal' aria-label='Close')
               .modal-body
-                img(src='https://dummyimage.com/850x350/dee2e6/6c757d.jpg' width='100%' height='auto' alt='zxc')
+                img(src='https://dummyimage.com/850x350/dee2e6/6c757d.jpg' width='100%' height='auto' alt='Sample Image')
                 br
                 br
-                p zxc
+                p A sample gallery image with a brief description.
         .col-md-4.mb-3(data-bs-toggle='modal' data-bs-target='#p1')
-          .card.shadow-sm
-            img(src='https://dummyimage.com/850x350/dee2e6/6c757d.jpg' alt='1' style='width: 100%; height: 180px;')
+          .card
+            img(src='https://dummyimage.com/850x350/dee2e6/6c757d.jpg' alt='Gallery Item 1' style='width: 100%; height: 180px;')
             .card-body
-              h6.card-title 1
+              h6.card-title Gallery Item 1
               .d-flex.justify-content-between.align-items-center
                 button.btn.btn-sm.btn-outline-secondary.col-12(type='button' data-bs-toggle='modal' data-bs-target='#p1')
-                  i.fas.fa-info-circle
+                  i.bi.bi-info-circle
                   |  Details
         #p1.modal(tabindex='-1' role='dialog')
           .modal-dialog.modal-lg
             .modal-content
               .modal-header
-                h5.modal-title 1
+                h5.modal-title Gallery Item 1
                 button.btn-close(type='button' data-bs-dismiss='modal' aria-label='Close')
               .modal-body
-                img(src='https://dummyimage.com/850x350/dee2e6/6c757d.jpg' width='100%' height='auto' alt='1')
+                img(src='https://dummyimage.com/850x350/dee2e6/6c757d.jpg' width='100%' height='auto' alt='Gallery Item 1')
                 br
                 br
                 p

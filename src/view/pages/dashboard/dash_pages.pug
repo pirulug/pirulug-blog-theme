@@ -1,4 +1,4 @@
-extends ../layouts/dashboard
+extends ../../layouts/dashboard
 
 append config
   -pageName = 'Pages'
@@ -10,7 +10,7 @@ block content
       h6.card-title Pages
     .card-body
       a.btn.btn-primary.col-12(href='dash_add_page.html')
-        i.fa.fa-edit
+        i.bi.bi-pencil-square
         |  Add Page
 
       .table-responsive
@@ -24,8 +24,8 @@ block content
               td About
               td
                 a.btn.btn-primary.btn-sm(href='?edit-id=1')
-                  i.fa.fa-edit
+                  i.bi.bi-pencil-square
                   |  Edit
                 a.btn.btn-danger.btn-sm(href='?delete-id=1')
-                  i.fa.fa-trash
+                  i.bi.bi-trash
                   |  Delete

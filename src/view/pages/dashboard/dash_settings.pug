@@ -1,4 +1,4 @@
-extends ../layouts/dashboard
+extends ../../layouts/dashboard
 
 append config
   -pageName = 'Settings'
@@ -17,13 +17,13 @@ block content
           label.form-label Description
           textarea.form-control(name='description' required='') Content Management System
         .mb-3
-          label.form-label Website&apos;s E-Mail Address
+          label.form-label Website Email Address
           input.form-control(name='email' type='email' value='admin@mail.com' required='')
         .mb-3
-          label.form-label reCAPTCHA v2 Site Key:
+          label.form-label reCAPTCHA v2 Site Key
           input.form-control(name='gcaptcha-sitekey' value='' type='text' required='')
         .mb-3
-          label.form-label reCAPTCHA v2 Secret Key:
+          label.form-label reCAPTCHA v2 Secret Key
           input.form-control(name='gcaptcha-secretkey' value='' type='text' required='')
         .mb-3
           label.form-label Facebook Profile
@@ -35,10 +35,10 @@ block content
           label.form-label Twitter Profile
           input.form-control(name='twitter' type='url' value='https://twitter.com')
         .mb-3
-          label.form-label Youtube Profile
+          label.form-label YouTube Profile
           input.form-control(name='youtube' type='url' value='https://www.youtube.com')
         .mb-3
-          label.form-label RTL Content (Right-To-Left)
+          label.form-label RTL Content (Right-to-Left)
           
           select.form-select(name='rtl' required='')
             option(value='No' selected='') No
@@ -57,8 +57,8 @@ block content
           
           select.form-select(name='date_format' required='')
             option(value='d.m.Y' selected='') 28.02.2023
-            option(value='d F Y') 28 Feuary 2023
-            option(value='F j, Y') Feuary 28, 2023
+            option(value='d F Y') 28 February 2023
+            option(value='F j, Y') February 28, 2023
             option(value='Y-m-d') 2023-02-28
             option(value='d/m/Y') 28/02/2023
             option(value='m/d/Y') 02/28/2023

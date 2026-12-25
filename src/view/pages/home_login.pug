@@ -1,8 +1,8 @@
 extends ../layouts/blog
 
 append config
-  -pageName = 'Indes'
-  -pageUrl = 'indes'
+  -pageName = 'Membership'
+  -pageUrl = 'home_login'
 
 block aside
   include ../includes/blog-aside
@@ -10,48 +10,48 @@ block aside
 block content
   .card
     .card-header
-      i.fas.fa-user-plus
+      i.bi.bi-person-plus
       |  Membership
     .card-body
       .row
         .col-md-6
           h5
-            i.fas.fa-user-plus
+            i.bi.bi-person-plus
             |  Registration
           hr
           form(action='' method='post')
             .input-group.mb-3.needs-validation
               span.input-group-text
-                i.fas.fa-user
+                i.bi.bi-person
               input.form-control(type='username' name='username' placeholder='Username' required='')
             .input-group.mb-3.needs-validation
               span.input-group-text
-                i.fas.fa-envelope
-              input.form-control(type='email' name='email' placeholder='E-Mail Address' required='')
+                i.bi.bi-envelope
+              input.form-control(type='email' name='email' placeholder='Email Address' required='')
             .input-group.mb-3.needs-validation
               span.input-group-text
-                i.fas.fa-key
+                i.bi.bi-key
               input.form-control(type='password' name='password' placeholder='Password' required='')
             center
               .g-recaptcha(data-sitekey='')
             br
             button.btn.btn-primary.col-12(type='submit' name='register')
-              i.fas.fa-sign-in-alt
+              i.bi.bi-box-arrow-in-right
               |               &nbsp;Sign Up
         .col-md-6
           h5
-            i.fas.fa-sign-in-alt
+            i.bi.bi-box-arrow-in-right
             |  Sign In
           hr
           form(action='' method='post')
             .input-group.mb-3.needs-validation
               span.input-group-text
-                i.fas.fa-user
+                i.bi.bi-person
               input.form-control(type='username' name='username' placeholder='Username' required='')
             .input-group.mb-3.needs-validation
               span.input-group-text
-                i.fas.fa-key
+                i.bi.bi-key
               input.form-control(type='password' name='password' placeholder='Password' required='')
             button.btn.btn-primary.col-12(type='submit' name='signin')
-              i.fas.fa-sign-in-alt
+              i.bi.bi-box-arrow-in-right
               |               &nbsp;Sign In
