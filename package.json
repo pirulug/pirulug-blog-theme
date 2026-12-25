@@ -1,8 +1,8 @@
 {
-  "homepage": "https://pirulug.github.io/admin-pirulug",
-  "name": "admin-pirulug",
-  "version": "1.0.0",
-  "description": "Admin dashboard bootstrap 5",
+  "homepage": "https://pirulug.github.io/pirulug-blog-theme",
+  "name": "pirulug-blog-theme",
+  "version": "2.0.0",
+  "description": "Bootstrap 5.3 Blog & Admin Dashboard theme",
   "keywords": [
     "template",
     "css",
@@ -25,7 +25,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pirulug/admin-pirulug.git"
+    "url": "git+https://github.com/pirulug/pirulug-blog-theme.git"
   },
   "devDependencies": {
     "@babel/core": "8.1.9",
