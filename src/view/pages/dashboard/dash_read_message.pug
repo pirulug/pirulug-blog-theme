@@ -5,6 +5,50 @@ append config
   -pageUrl = 'dash_messages'
 
 block content
+  .card
+    .card-header.d-flex.flex-wrap.justify-content-between.align-items-center.gap-2
+      div
+        h5.card-title.mb-1 Partnership Inquiry
+        small.text-body-secondary
+          i.bi.bi-clock.me-1
+          | Received on February 28, 2023 at 09:15 AM
+      .d-flex.gap-2
+        a.btn.btn-outline-secondary.btn-sm(href='dash_messages.html')
+          i.bi.bi-arrow-left.me-1
+          | Back to Inbox
+        a.btn.btn-danger.btn-sm(href='dash_messages.html')
+          i.bi.bi-trash.me-1
+          | Delete
 
+    .card-body
+      .d-flex.align-items-center.gap-3.pb-3.mb-4.border-bottom
+        img.rounded-circle.border(src='https://dummyimage.com/48x48/d63384/fff.jpg' width='48' height='48' alt='Vanessa Tucker')
+        div
+          .fw-semibold Vanessa Tucker
+          small.text-body-secondary vanessa@example.com
 
-block scripts 
+      .mb-4
+        p Hi PiruBlog team,
+        p
+          | We have been following your articles on modern front-end development and Bootstrap 5 theming. We would love to collaborate on an upcoming tutorial series and share some design resources with your readers.
+        p
+          | Please let us know if you are available for a quick chat next week.
+        p.mb-0
+          | Best regards,
+          br
+          strong Vanessa Tucker
+
+      hr
+      h6.mb-3
+        i.bi.bi-reply.me-1
+        | Quick Reply
+      form(action='' method='post')
+        .mb-3
+          textarea.form-control(rows='4' placeholder='Write your reply here...' required='')
+        .d-flex.justify-content-end.gap-2
+          a.btn.btn-outline-secondary(href='dash_messages.html') Cancel
+          button.btn.btn-primary(type='submit')
+            i.bi.bi-send.me-1
+            | Send Reply
+
+block scripts

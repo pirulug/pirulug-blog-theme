@@ -4,6 +4,9 @@ append config
   -pageName = 'Post'
   -pageUrl = 'dash_add_post'
 
+block styles
+  link(rel='stylesheet' href='assets/plugin/richtext/richtext.css')
+
 block content
   .card
     h6.card-header Add Post
@@ -38,8 +41,9 @@ block content
             option(value='5') JavaScript
         .mb-3
           label.form-label Content
-          textarea.form-control
+          textarea#post-editor.form-control(name='content' data-richtext placeholder='Write post content...')
         input.btn.btn-primary.col-12(type='submit' name='add' value='Add')
 
 
-block scripts 
+block scripts
+  script(src='assets/plugin/richtext/richtext.js')

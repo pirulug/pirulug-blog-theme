@@ -6,34 +6,77 @@ append config
 
 block content
   .card
-    h6.card-header Messages
+    .card-header.d-flex.justify-content-between.align-items-center
+      h5.card-title.mb-0 Inbox Messages
+      span.badge.bg-primary 3 Unread
     .card-body
       .table-responsive
         table.table.table-hover.align-middle
           thead
             tr
-              th Name
+              th Sender
               th Email
+              th Subject
               th Date
-              th Viewed
+              th Status
               th Actions
           tbody
             tr
-              td(colspan='5') No data available in the table.
-  
-      nav
-        ul.pagination
-          li.page-item
-            a.page-link(href='#') 
+              td.fw-semibold Vanessa Tucker
+              td vanessa@example.com
+              td Partnership Inquiry
+              td 28.02.2023, 09:15
+              td
+                span.badge.bg-primary Unread
+              td
+                a.btn.btn-primary.btn-sm.me-1(href='dash_read_message.html')
+                  i.bi.bi-eye.me-1
+                  | Read
+                a.btn.btn-danger.btn-sm(href='?delete-id=1')
+                  i.bi.bi-trash
+                  |  Delete
+            tr
+              td.fw-semibold William Harris
+              td william@example.com
+              td Question about Custom Themes
+              td 27.02.2023, 18:42
+              td
+                span.badge.bg-primary Unread
+              td
+                a.btn.btn-primary.btn-sm.me-1(href='dash_read_message.html')
+                  i.bi.bi-eye.me-1
+                  | Read
+                a.btn.btn-danger.btn-sm(href='?delete-id=2')
+                  i.bi.bi-trash
+                  |  Delete
+            tr
+              td Christina Mason
+              td christina@example.com
+              td Guest Post Submission
+              td 26.02.2023, 14:10
+              td
+                span.badge.bg-secondary Read
+              td
+                a.btn.btn-primary.btn-sm.me-1(href='dash_read_message.html')
+                  i.bi.bi-eye.me-1
+                  | Read
+                a.btn.btn-danger.btn-sm(href='?delete-id=3')
+                  i.bi.bi-trash
+                  |  Delete
+
+      nav(aria-label='Page navigation')
+        ul.pagination.justify-content-center.mb-0
+          li.page-item.disabled
+            a.page-link(href='#' tabindex='-1' aria-disabled='true')
               i.bi.bi-chevron-left
-          li.page-item
-            a.page-link.active(href='#') 1
+          li.page-item.active
+            a.page-link(href='#') 1
           li.page-item
             a.page-link(href='#') 2
           li.page-item
             a.page-link(href='#') 3
           li.page-item
-            a.page-link(href='#') 
+            a.page-link(href='#')
               i.bi.bi-chevron-right
 
-block scripts 
+block scripts

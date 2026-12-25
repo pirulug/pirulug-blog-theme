@@ -19,7 +19,7 @@ mixin subItem(title, href, icon, id, pages)
     a.sidebar-link(class=(isActive === "si" ? undefined : "collapsed") data-bs-target=`#${id}` data-bs-toggle='collapse')
       i.align-middle(data-feather=`${icon}`)
       span.align-middle #{title}
-    ul.sidebar-dropdown.list-unstyled.collapse(class=(isActive === "si" ? "show" : undefined) id=`${id}` data-bs-parent='#sidebar')    
+    ul.sidebar-dropdown.list-unstyled.collapse(class=(isActive === "si" ? "show" : undefined) id=`${id}` data-bs-parent='#sidebar')
       block
 
 mixin subLink(title, url)
@@ -33,47 +33,44 @@ nav#sidebar.sidebar.js-sidebar
       span.align-middle #{siteName}
     ul.sidebar-nav
 
+      +header('Overview')
       +item("Dashboard", "dash_dashboard", "sliders")
 
-      //- +header('Post')
-
-      +subItem("Entradas", "#", "layout", "post", ["dash_add_post","dash_posts","dash_categories","dash_comments"]) 
-        +subLink("Add post", "dash_add_post")
-        +subLink("Post", "dash_posts")
+      +header('Content')
+      +subItem("Posts", "#", "edit-3", "post", ["dash_add_post","dash_posts","dash_categories","dash_add_category","dash_comments"])
+        +subLink("All Posts", "dash_posts")
+        +subLink("Add Post", "dash_add_post")
         +subLink("Categories", "dash_categories")
         +subLink("Comments", "dash_comments")
 
-      //- +header('Medios')
+      +subItem("Pages", "#", "file-text", "pages", ["dash_add_page","dash_pages"])
+        +subLink("All Pages", "dash_pages")
+        +subLink("Add Page", "dash_add_page")
 
-      +item("Files", "dash_files", "file")
+      +subItem("Gallery", "#", "image", "gallery", ["dash_add_image","dash_gallery"])
+        +subLink("All Images", "dash_gallery")
+        +subLink("Add Image", "dash_add_image")
 
-      //- +header('Pages')
+      +subItem("Files", "#", "folder", "files", ["dash_files","dash_upload_file"])
+        +subLink("All Files", "dash_files")
+        +subLink("Upload File", "dash_upload_file")
 
-      +subItem("Pages", "#", "file", "pages", ["dash_add_page","dash_pages"]) 
-        +subLink("Add page", "dash_add_page")
-        +subLink("Pages", "dash_pages")
-
+      +header('Communication')
       +item("Messages", "dash_messages", "message-square")
-
-      
       +item("Subscribers", "dash_subscribers", "mail")
-     
-      //- +header('Gallery')
-      
-      +subItem("Gallery", "#", "grid", "gallery", ["dash_add_image","dash_gallery"]) 
-        +subLink("Add image", "dash_add_image")
-        +subLink("Gallery", "dash_gallery")
-      
-      //- +header('Widgets')
-      
-      +subItem("Widgets", "#", "layout", "widgets", ["dash_add_widget","dash_widgets"])  
-        +subLink("Add widgets", "dash_add_widget")
-        +subLink("Widgets", "dash_widgets")
 
-      //- +header('Settings')
+      +header('Appearance & System')
+      +subItem("Widgets", "#", "layout", "widgets", ["dash_add_widget","dash_widgets"])
+        +subLink("All Widgets", "dash_widgets")
+        +subLink("Add Widget", "dash_add_widget")
 
-      +item("Menu", "dash_menu_editor", "list")
+      +subItem("Menu", "#", "list", "menu", ["dash_menu_editor","dash_add_menu"])
+        +subLink("Menu Editor", "dash_menu_editor")
+        +subLink("Add Menu Item", "dash_add_menu")
 
       +item("Users", "dash_users", "users")
-
       +item("Settings", "dash_settings", "settings")
+
+      +header('Authentication')
+      +item("Sign In", "sign-in", "log-in")
+      +item("Sign Up", "sign-up", "user-plus")

@@ -5,125 +5,246 @@ append config
   -pageUrl = 'dash_dashboard'
 
 block content
-  .card
-    h6.card-header Shortcuts
-    .card-body
-      .text-center
-        a.btn.btn-primary(href='add_post.php')
-          i.bi.bi-pencil-square
-          br
-          | Write Post
-        a.btn.btn-primary(href='settings.php')
-          i.bi.bi-gear
-          br
-          |  Settings
-        a.btn.btn-primary(href='messages.php')
-          i.bi.bi-envelope
-          br
-          |  Messages
-        a.btn.btn-primary(href='menu_editor.php')
-          i.bi.bi-list
-          br
-          |  Menu Editor
-        a.btn.btn-primary(href='add_page.php')
-          i.bi.bi-file-earmark-text
-          br
-          |  Add Page
-        a.btn.btn-primary(href='add_image.php')
-          i.bi.bi-camera
-          br
-          |  Add Image
-        a.btn.btn-primary(href='widgets.php')
-          i.bi.bi-archive
-          br
-          |  Widgets
-        a.btn.btn-primary(href='upload_file.php')
-          i.bi.bi-upload
-          br
-          |  Upload File
-        a.btn.btn-primary(href='../index.php' target='_blank')
-          i.bi.bi-eye
-          br
-          |  View Site
-  
+  // KPI Stat Cards
   .row
-    .col-md-6.column
+    .col-sm-6.col-xl-3
       .card
-        h6.card-header Statistics
         .card-body
-          ul.list-group
-            li.list-group-item.d-flex.justify-content-between.align-items-start
-              a(href='posts.php')
-                i.bi.bi-list
-                |  Posts
-              span.badge.bg-primary.rounded-pill
-                | 2
-            li.list-group-item.d-flex.justify-content-between.align-items-start
-              a(href='categories.php')
-                i.bi.bi-list-ol
-                |  Categories
-              span.badge.bg-primary.rounded-pill
-                | 5
-            li.list-group-item.d-flex.justify-content-between.align-items-start
-              a(href='comments.php')
-                i.bi.bi-chat-dots
-                |  Comments
-              span.badge.bg-primary.rounded-pill
-                | 9
-            li.list-group-item.d-flex.justify-content-between.align-items-start
-              a(href='gallery.php')
-                i.bi.bi-image
-                |  Images
-              span.badge.bg-primary.rounded-pill
-                | 2
-            li.list-group-item.d-flex.justify-content-between.align-items-start
-              a(href='pages.php')
-                i.bi.bi-file-earmark-text
-                |  Pages
-              span.badge.bg-primary.rounded-pill
-                | 1
-            li.list-group-item.d-flex.justify-content-between.align-items-start
-              a(href='widgets.php')
-                i.bi.bi-archive
-                |  Widgets
-              span.badge.bg-primary.rounded-pill
-                | 1
-            li.list-group-item.d-flex.justify-content-between.align-items-start
-              a(href='files.php')
-                i.bi.bi-folder2-open
-                |  Files
-              span.badge.bg-primary.rounded-pill
-                | 15
-            li.list-group-item.d-flex.justify-content-between.align-items-start
-              a(href='messages.php')
-                i.bi.bi-envelope
-                |  Messages
-              span.badge.bg-primary.rounded-pill
-                | 0
-            li.list-group-item.d-flex.justify-content-between.align-items-start
-              a(href='users.php')
-                i.bi.bi-people
-                |  Users
-              span.badge.bg-primary.rounded-pill
-                | 1
-    .col-md-6.column
+          .row
+            .col.mt-0
+              h5.card-title Monthly Views
+            .col-auto
+              .stat.text-primary
+                i.bi.bi-eye
+          h1.mt-1.mb-3 24,890
+          .mb-0
+            span.text-success
+              i.bi.bi-arrow-up-short
+              | 12.4%
+            span.text-body-secondary.ms-1 Since last month
+    .col-sm-6.col-xl-3
       .card
-        h6.card-header Recent Comments
-        .card-container-toggle
-          .card-body
-            .row
-              .col-md-2.d-flex.align-items-center
-                img.img-thumbnail(src='https://dummyimage.com/150x150/d63384/fff.jpg')
-              .col-md-10
-                a(href='comments.php?edit-id=9')
-                  span
-                    | Comment by 
-                    strong admin 
-                    |  on 
-                    strong 28.02.2023, 02:53
-                br
-                strong Status:
+        .card-body
+          .row
+            .col.mt-0
+              h5.card-title Published Posts
+            .col-auto
+              .stat.text-primary
+                i.bi.bi-file-earmark-text
+          h1.mt-1.mb-3 48
+          .mb-0
+            span.text-success
+              i.bi.bi-arrow-up-short
+              | 6
+            span.text-body-secondary.ms-1 New this month
+    .col-sm-6.col-xl-3
+      .card
+        .card-body
+          .row
+            .col.mt-0
+              h5.card-title Comments
+            .col-auto
+              .stat.text-primary
+                i.bi.bi-chat-dots
+          h1.mt-1.mb-3 184
+          .mb-0
+            span.text-warning
+              i.bi.bi-clock
+              |  5
+            span.text-body-secondary.ms-1 Pending review
+    .col-sm-6.col-xl-3
+      .card
+        .card-body
+          .row
+            .col.mt-0
+              h5.card-title Subscribers
+            .col-auto
+              .stat.text-primary
+                i.bi.bi-people
+          h1.mt-1.mb-3 1,320
+          .mb-0
+            span.text-success
+              i.bi.bi-arrow-up-short
+              | 4.8%
+            span.text-body-secondary.ms-1 Since last week
+
+  // Traffic Chart + Quick Shortcuts
+  .row
+    .col-lg-8
+      .card
+        .card-header
+          h5.card-title.mb-0 Traffic Overview
+        .card-body
+          canvas#dashboard-traffic-chart(height='110')
+
+    .col-lg-4
+      .card
+        .card-header
+          h5.card-title.mb-0 Quick Shortcuts
+        .card-body
+          .row.g-2
+            .col-6
+              a.btn.btn-primary.w-100.py-3(href='dash_add_post.html')
+                i.bi.bi-pencil-square.d-block.fs-5.mb-1
+                | Write Post
+            .col-6
+              a.btn.btn-outline-primary.w-100.py-3(href='dash_add_page.html')
+                i.bi.bi-file-earmark-plus.d-block.fs-5.mb-1
+                | Add Page
+            .col-6
+              a.btn.btn-outline-primary.w-100.py-3(href='dash_add_image.html')
+                i.bi.bi-camera.d-block.fs-5.mb-1
+                | Add Image
+            .col-6
+              a.btn.btn-outline-primary.w-100.py-3(href='dash_upload_file.html')
+                i.bi.bi-upload.d-block.fs-5.mb-1
+                | Upload File
+            .col-6
+              a.btn.btn-outline-secondary.w-100.py-3(href='dash_settings.html')
+                i.bi.bi-gear.d-block.fs-5.mb-1
+                | Settings
+            .col-6
+              a.btn.btn-outline-secondary.w-100.py-3(href='index.html' target='_blank')
+                i.bi.bi-box-arrow-up-right.d-block.fs-5.mb-1
+                | View Site
+
+  // Statistics + Recent Comments
+  .row
+    .col-lg-5
+      .card
+        .card-header
+          h5.card-title.mb-0 Site Summary
+        .card-body
+          ul.list-group.list-group-flush
+            li.list-group-item.d-flex.justify-content-between.align-items-center.px-0
+              a.text-decoration-none(href='dash_posts.html')
+                i.bi.bi-list.me-2
+                | Posts
+              span.badge.bg-primary.rounded-pill 48
+            li.list-group-item.d-flex.justify-content-between.align-items-center.px-0
+              a.text-decoration-none(href='dash_categories.html')
+                i.bi.bi-list-ol.me-2
+                | Categories
+              span.badge.bg-primary.rounded-pill 5
+            li.list-group-item.d-flex.justify-content-between.align-items-center.px-0
+              a.text-decoration-none(href='dash_comments.html')
+                i.bi.bi-chat-dots.me-2
+                | Comments
+              span.badge.bg-primary.rounded-pill 184
+            li.list-group-item.d-flex.justify-content-between.align-items-center.px-0
+              a.text-decoration-none(href='dash_gallery.html')
+                i.bi.bi-image.me-2
+                | Gallery Images
+              span.badge.bg-primary.rounded-pill 12
+            li.list-group-item.d-flex.justify-content-between.align-items-center.px-0
+              a.text-decoration-none(href='dash_pages.html')
+                i.bi.bi-file-earmark-text.me-2
+                | Pages
+              span.badge.bg-primary.rounded-pill 4
+            li.list-group-item.d-flex.justify-content-between.align-items-center.px-0
+              a.text-decoration-none(href='dash_files.html')
+                i.bi.bi-folder2-open.me-2
+                | Files
+              span.badge.bg-primary.rounded-pill 15
+            li.list-group-item.d-flex.justify-content-between.align-items-center.px-0
+              a.text-decoration-none(href='dash_messages.html')
+                i.bi.bi-envelope.me-2
+                | Unread Messages
+              span.badge.bg-danger.rounded-pill 3
+            li.list-group-item.d-flex.justify-content-between.align-items-center.px-0
+              a.text-decoration-none(href='dash_users.html')
+                i.bi.bi-people.me-2
+                | Users
+              span.badge.bg-primary.rounded-pill 4
+
+    .col-lg-7
+      .card
+        .card-header.d-flex.justify-content-between.align-items-center
+          h5.card-title.mb-0 Recent Comments
+          a.btn.btn-sm.btn-outline-secondary(href='dash_comments.html') View All
+        .card-body
+          .d-flex.gap-3.pb-3.mb-3.border-bottom
+            img.rounded-circle.border.flex-shrink-0(src='https://dummyimage.com/44x44/d63384/fff.jpg' width='44' height='44' alt='Alex Morgan')
+            .flex-grow-1
+              .d-flex.justify-content-between.align-items-center.mb-1
+                span
+                  strong Alex Morgan
+                  |  on 
+                  a.text-decoration-none(href='dash_comments.html') Getting Started with Bootstrap 5
                 span.badge.bg-success Approved
-                p 
-                  i Lorem ipsum is simply dummy text of the printing and typesetting industry.
-block scripts 
+              p.mb-1.text-body-secondary
+                | Great walkthrough! The dark mode setup worked right out of the box.
+              small.text-body-secondary
+                i.bi.bi-clock.me-1
+                | 2 hours ago
+
+          .d-flex.gap-3.pb-3.mb-3.border-bottom
+            img.rounded-circle.border.flex-shrink-0(src='https://dummyimage.com/44x44/0d6efd/fff.jpg' width='44' height='44' alt='Elena Rivera')
+            .flex-grow-1
+              .d-flex.justify-content-between.align-items-center.mb-1
+                span
+                  strong Elena Rivera
+                  |  on 
+                  a.text-decoration-none(href='dash_comments.html') Webpack 5 Asset Modules Guide
+                span.badge.bg-warning.text-dark Pending
+              p.mb-1.text-body-secondary
+                | Could you also add an example for custom font paths with Sass?
+              small.text-body-secondary
+                i.bi.bi-clock.me-1
+                | 5 hours ago
+
+          .d-flex.gap-3
+            img.rounded-circle.border.flex-shrink-0(src='https://dummyimage.com/44x44/198754/fff.jpg' width='44' height='44' alt='Daniel Brooks')
+            .flex-grow-1
+              .d-flex.justify-content-between.align-items-center.mb-1
+                span
+                  strong Daniel Brooks
+                  |  on 
+                  a.text-decoration-none(href='dash_comments.html') Sample Post Title 1
+                span.badge.bg-success Approved
+              p.mb-1.text-body-secondary
+                | Clean typography and super fast load times. Keep up the great work!
+              small.text-body-secondary
+                i.bi.bi-clock.me-1
+                | Yesterday
+
+block scripts
+  script(src='assets/plugin/chartjs/chartjs.js')
+  script.
+    document.addEventListener('DOMContentLoaded', function () {
+      const ctx = document.getElementById('dashboard-traffic-chart');
+      if (!ctx || !window.Chart) return;
+      new window.Chart(ctx, {
+        type: 'line',
+        data: {
+          labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug'],
+          datasets: [
+            {
+              label: 'Page Views',
+              data: [12400, 15800, 14900, 18200, 21500, 19800, 23400, 24890],
+              borderColor: '#ff0055',
+              backgroundColor: 'rgba(255, 0, 85, 0.12)',
+              fill: true,
+              tension: 0.35
+            },
+            {
+              label: 'Unique Visitors',
+              data: [7800, 9400, 8900, 11200, 13400, 12600, 14900, 16120],
+              borderColor: '#3b7ddd',
+              backgroundColor: 'rgba(59, 125, 221, 0.08)',
+              fill: true,
+              tension: 0.35
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          plugins: {
+            legend: { position: 'top' }
+          },
+          scales: {
+            y: { beginAtZero: true }
+          }
+        }
+      });
+    });
