@@ -14,10 +14,10 @@ html(lang='en')
     title #{pageName} | #{siteName}
 
     // Favicon
-    link(rel='apple-touch-icon' sizes='180x180' href='img/favicon/apple-touch-icon.png')
-    link(rel='icon' type='image/png' sizes='32x32' href='img/favicon/favicon-32x32.png')
-    link(rel='icon' type='image/png' sizes='16x16' href='img/favicon/favicon-16x16.png')
-    link(rel='manifest' href='img/favicon/site.webmanifest')
+    link(rel='apple-touch-icon' sizes='180x180' href='assets/img/favicon/apple-touch-icon.png')
+    link(rel='icon' type='image/png' sizes='32x32' href='assets/img/favicon/favicon-32x32.png')
+    link(rel='icon' type='image/png' sizes='16x16' href='assets/img/favicon/favicon-16x16.png')
+    link(rel='manifest' href='assets/img/favicon/site.webmanifest')
 
     // Google Font
     link(rel='preconnect' href='https://fonts.googleapis.com')
@@ -26,16 +26,14 @@ html(lang='en')
 
 
     // Core theme CSS (includes Bootstrap)
-    link(href='css/app.css', rel='stylesheet')
+    link(href='assets/css/app.css', rel='stylesheet')
+    link(href='assets/plugin/bootstrap-icons/bootstrap-icons.css', rel='stylesheet')
 
   body
 
     header.container.my-4
       .row.align-items-center
         .col-3
-          .d-lg-none
-            button.btn.btn-primary(type='button', data-bs-toggle='collapse', data-bs-target='#navbar-main', aria-controls='navbar-main', aria-expanded='false', aria-label='Toggle navigation')
-              i.bi.bi-list
           .d-lg-inline-block.d-none
             button.btn.btn-facebook.me-1
               i.bi.bi-facebook
@@ -107,4 +105,4 @@ html(lang='en')
     include ../includes/blog-footer
 
     // Core theme JS
-    script(src='js/app.js')
+    script(src='assets/js/app.js')

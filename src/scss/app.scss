@@ -18,8 +18,9 @@
 @import "3-components/buttons";
 @import "3-components/card";
 @import "3-components/dropdown";
-@import "3-components/feather";
 @import "3-components/hamburger";
+@import "3-components/navbar";
+@import "3-components/pagination";
 @import "3-components/stat";
 @import "3-components/tab";
 
@@ -32,20 +33,6 @@
 @import "4-layout/wrapper";
 
 // Theme utilities
-
-// Theme plugins
-// Bootstrap Icons
-$bootstrap-icons-font-dir: "bootstrap-icons/font/fonts";
-@import "~bootstrap-icons/font/bootstrap-icons";
-
-// Simplebar (imported in src/js/app.js)
-
-// Flatpickr
-@import "~flatpickr/dist/flatpickr";
-
-// Theme plugin styles
-@import "6-vendor/simplebar";
-@import "6-vendor/flatpickr";
 
 // Theme styles
 @import "7-hacks/hack";

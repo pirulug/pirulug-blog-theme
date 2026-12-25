@@ -1,3 +1,4 @@
+const Fs = require("fs");
 const Path = require("path");
 const PugWebpackPlugin = require("./scripts/pug-webpack-plugin");
 const BeautifyHtmlWebpackPlugin = require("./scripts/beautify-html-webpack-plugin");
@@ -15,9 +16,27 @@ const opts = {
 // PUG
 const PAGES_DIR = Path.resolve(__dirname, "src", "view", "pages");
 
+// Plugins (src/plugins/{name}/{name}.js)
+const PLUGINS_DIR = Path.resolve(__dirname, "src", "plugins");
+const getPluginEntries = () => {
+  const entries = {};
+  if (!Fs.existsSync(PLUGINS_DIR)) return entries;
+
+  for (const entry of Fs.readdirSync(PLUGINS_DIR, { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    const entryFile = Path.join(PLUGINS_DIR, entry.name, `${entry.name}.js`);
+    if (Fs.existsSync(entryFile)) {
+      entries[`plugin/${entry.name}`] = entryFile;
+    }
+  }
+
+  return entries;
+};
+
 module.exports = {
   entry: {
     app: "./src/js/app.js",
+    ...getPluginEntries(),
   },
   mode: process.env.NODE_ENV === "production" ? "production" : "development",
   devtool:
@@ -25,8 +44,15 @@ module.exports = {
   output: {
     path: Path.join(opts.rootDir, "dist"),
     pathinfo: opts.devBuild,
-    filename: "js/[name].js",
-    chunkFilename: "js/[name].js",
+    filename: (pathData) => {
+      const name = pathData.chunk.name;
+      if (name && name.startsWith("plugin/")) {
+        const pluginName = name.slice("plugin/".length);
+        return `assets/plugin/${pluginName}/${pluginName}.js`;
+      }
+      return "assets/js/[name].js";
+    },
+    chunkFilename: "assets/js/[name].js",
   },
   performance: { hints: false },
   optimization: {
@@ -44,16 +70,23 @@ module.exports = {
   plugins: [
     // DELETE
     new CleanWebpackPlugin(),
-    // Extract css files to seperate bundle
+    // Extract css files to separate bundle
     new MiniCssExtractPlugin({
-      filename: "css/app.css",
-      chunkFilename: "css/app.css",
+      filename: (pathData) => {
+        const name = pathData.chunk.name;
+        if (name && name.startsWith("plugin/")) {
+          const pluginName = name.slice("plugin/".length);
+          return `assets/plugin/${pluginName}/${pluginName}.css`;
+        }
+        return "assets/css/[name].css";
+      },
+      chunkFilename: "assets/css/[name].css",
     }),
-    // Copy fonts and images to dist
+    // Copy fonts and images to dist/assets
     new CopyWebpackPlugin({
       patterns: [
-        { from: "src/fonts", to: "fonts" },
-        { from: "src/img", to: "img" },
+        { from: "src/fonts", to: "assets/fonts" },
+        { from: "src/img", to: "assets/img" },
       ],
     }),
     // Compilar paginas .pug
@@ -110,7 +143,7 @@ module.exports = {
         test: /\.(woff(2)?|ttf|eot|svg)(\?v=\d+\.\d+\.\d+)?$/,
         type: "asset/resource",
         generator: {
-          filename: "fonts/[name][ext]",
+          filename: "assets/fonts/[name][ext]",
         },
       },
       // Load images
@@ -118,7 +151,7 @@ module.exports = {
         test: /\.(png|jpg|jpeg|gif)(\?v=\d+\.\d+\.\d+)?$/,
         type: "asset/resource",
         generator: {
-          filename: "img/[name][ext]",
+          filename: "assets/img/[name][ext]",
         },
       },
     ],

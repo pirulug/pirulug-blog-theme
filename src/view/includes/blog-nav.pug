@@ -1,62 +1,127 @@
 block config
 
 // Responsive navbar
-nav.navbar.navbar-expand-lg.bg-body
-  .container.justify-content-center
-    .d-lg-none.navbar-brand Menu
+nav.navbar.navbar-expand-lg.bg-body.blog-navbar
+  .container
+    a.navbar-brand.d-lg-none.fw-semibold(href='index.html')
+      i.bi.bi-journal-richtext.me-2
+      | Menu
+    button.navbar-toggler(type='button' data-bs-toggle='collapse' data-bs-target='#navbar-main' aria-controls='navbar-main' aria-expanded='false' aria-label='Toggle navigation')
+      i.bi.bi-list.fs-4
 
     #navbar-main.collapse.navbar-collapse.justify-content-between
-      ul.navbar-nav
+      ul.navbar-nav.me-auto.mb-2.mb-lg-0
         li.nav-item
-          a.nav-link.active(href='index.html') 
-            i.bi.bi-house.me-1
-            | Home
-        li.nav-item
-          a.nav-link(href='dash_dashboard.html') 
-            i.bi.bi-circle.me-1
-            | Dashboard
-        li.nav-item
-          a.nav-link(href='home_login.html') 
-            i.bi.bi-circle.me-1
-            | Login
-        li.nav-item
-          a.nav-link(href='home_post.html') 
-            i.bi.bi-circle.me-1
-            | Post
-        li.nav-item
-          a.nav-link(href='home_gallery.html') 
-            i.bi.bi-images.me-1
-            | Gallery
-        li.nav-item
-          a.nav-link(href='home_blog.html') 
-            i.bi.bi-list.me-1
-            | Articles
-        li.nav-item
-          a.nav-link(href='home_contact.html') 
-            i.bi.bi-circle.me-1
-            | Contact
+          a.nav-link.active(href='index.html')
+            i.bi.bi-house
+            span Home
 
-      ul.navbar-nav  
         li.nav-item.dropdown
-          a.nav-link.dropdown-toggle(href='#' data-bs-toggle='dropdown')
-            img.avatar.img-fluid.rounded.me-1(src='https://dummyimage.com/50x50/d63384/fff.jpg' alt='Charles Hall')
-            span Pirulug
-          .dropdown-menu.dropdown-menu-end
-            a.dropdown-item(href='pages-profile.html')
-              i.align-middle.me-1(data-feather='user')
-              |  Profile
-            a.dropdown-item(href='#')
-              i.align-middle.me-1(data-feather='pie-chart')
-              |  Analytics
-            .dropdown-divider
-            a.dropdown-item(href='pages-settings.html')
-              i.align-middle.me-1(data-feather='settings')
-              |  Settings &amp; Privacy
-            a.dropdown-item(href='#')
-              i.align-middle.me-1(data-feather='help-circle')
-              |  Help Center
-            .dropdown-divider
-            a.dropdown-item(href='#') 
-              i.align-middle.me-1(data-feather='log-out')
-              | Log out
+          a.nav-link.dropdown-toggle(href='#' role='button' data-bs-toggle='dropdown' data-bs-auto-close='outside' aria-expanded='false')
+            span
+              i.bi.bi-file-earmark-text.me-1
+              | Articles
+          ul.dropdown-menu
+            li
+              a.dropdown-item(href='home_blog.html')
+                i.bi.bi-grid
+                | All Articles
+            li
+              a.dropdown-item(href='home_post.html')
+                i.bi.bi-file-text
+                | Single Post
+            li.dropdown-submenu
+              a.dropdown-item.dropdown-toggle(href='#' role='button' aria-expanded='false')
+                span
+                  i.bi.bi-tags.me-1
+                  | Categories
+              ul.dropdown-menu
+                li
+                  a.dropdown-item(href='home_category.html')
+                    i.bi.bi-palette
+                    | Web Design
+                li
+                  a.dropdown-item(href='home_category.html')
+                    i.bi.bi-filetype-js
+                    | JavaScript
+                li
+                  a.dropdown-item(href='home_category.html')
+                    i.bi.bi-filetype-html
+                    | HTML &amp; CSS
+                li
+                  a.dropdown-item(href='home_category.html')
+                    i.bi.bi-book
+                    | Tutorials
+            li
+              hr.dropdown-divider
+            li
+              a.dropdown-item(href='home_search.html')
+                i.bi.bi-search
+                | Search
 
+        li.nav-item
+          a.nav-link(href='home_gallery.html')
+            i.bi.bi-images
+            span Gallery
+
+        li.nav-item.dropdown
+          a.nav-link.dropdown-toggle(href='#' role='button' data-bs-toggle='dropdown' data-bs-auto-close='outside' aria-expanded='false')
+            span
+              i.bi.bi-collection.me-1
+              | Pages
+          ul.dropdown-menu
+            li
+              a.dropdown-item(href='home_page.html')
+                i.bi.bi-info-circle
+                | About
+            li
+              a.dropdown-item(href='home_login.html')
+                i.bi.bi-box-arrow-in-right
+                | Membership
+            li
+              a.dropdown-item(href='home_profile.html')
+                i.bi.bi-person-gear
+                | Profile Settings
+            li
+              hr.dropdown-divider
+            li
+              a.dropdown-item(href='dash_dashboard.html')
+                i.bi.bi-speedometer2
+                | Dashboard
+
+        li.nav-item
+          a.nav-link(href='home_contact.html')
+            i.bi.bi-envelope
+            span Contact
+
+      ul.navbar-nav.ms-lg-auto
+        li.nav-item.dropdown
+          a.nav-link.dropdown-toggle(href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false')
+            span.d-inline-flex.align-items-center
+              img.avatar.img-fluid.rounded.me-2(src='https://dummyimage.com/50x50/d63384/fff.jpg' alt='Pirulug')
+              span Pirulug
+          ul.dropdown-menu.dropdown-menu-end
+            li
+              a.dropdown-item(href='home_profile.html')
+                i.bi.bi-person
+                | Profile
+            li
+              a.dropdown-item(href='dash_dashboard.html')
+                i.bi.bi-speedometer2
+                | Dashboard
+            li
+              hr.dropdown-divider
+            li
+              a.dropdown-item(href='dash_settings.html')
+                i.bi.bi-gear
+                | Settings &amp; Privacy
+            li
+              a.dropdown-item(href='home_contact.html')
+                i.bi.bi-question-circle
+                | Help Center
+            li
+              hr.dropdown-divider
+            li
+              a.dropdown-item(href='sign-in.html')
+                i.bi.bi-box-arrow-right
+                | Log out

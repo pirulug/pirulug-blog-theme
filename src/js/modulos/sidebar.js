@@ -1,5 +1,4 @@
 // Usage: https://github.com/Grsmto/simplebar
-import SimpleBar from "simplebar";
 
 if (document.getElementsByClassName("js-simplebar")[0]) {
   const initialize = () => {
@@ -8,7 +7,9 @@ if (document.getElementsByClassName("js-simplebar")[0]) {
   };
 
   const initializeSimplebar = () => {
-    const simplebarInstance = new SimpleBar(
+    if (!window.SimpleBar) return;
+
+    const simplebarInstance = new window.SimpleBar(
       document.getElementsByClassName("js-simplebar")[0]
     );
 

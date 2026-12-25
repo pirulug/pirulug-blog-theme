@@ -37,44 +37,121 @@ block content
       p.fs-5.mb-4 Venus has a runaway greenhouse effect. I kind of want to know what happened there because we're twirling knobs here on Earth without knowing the consequences of it. Mars once had running water. It's bone dry today. Something bad happened there as well.
 
   // Comments section
-  section.mb-5
+  section#comments.mb-5
     .card
+      .card-header.d-flex.justify-content-between.align-items-center
+        h5.mb-0
+          i.bi.bi-chat-dots.me-2
+          | Comments
+          span.badge.text-bg-secondary.ms-2 4
+        .dropdown
+          button.btn.btn-sm.btn-outline-secondary.dropdown-toggle(type='button' data-bs-toggle='dropdown' aria-expanded='false')
+            i.bi.bi-sort-down.me-1
+            | Newest
+          ul.dropdown-menu.dropdown-menu-end
+            li
+              a.dropdown-item.active(href='#comments') Newest
+            li
+              a.dropdown-item(href='#comments') Oldest
+            li
+              a.dropdown-item(href='#comments') Most Liked
+
       .card-body
-
         // Comment form
-        form.mb-4
-          textarea.form-control(rows='3', placeholder='Join the discussion and leave a comment!')
+        form.bg-body-tertiary.border.rounded.p-3.mb-4
+          label.form-label.fw-semibold(for='comment-textarea') Leave a comment
+          textarea#comment-textarea.form-control.mb-3(rows='3' placeholder='Join the discussion and leave a comment...' required='')
+          .d-flex.flex-wrap.justify-content-between.align-items-center.gap-2
+            small.text-body-secondary
+              i.bi.bi-info-circle.me-1
+              | Please keep comments respectful and on topic.
+            button.btn.btn-primary.btn-sm(type='submit')
+              i.bi.bi-send.me-1
+              | Post Comment
 
-        // Comment with nested comments
-        .d-flex.mb-4
-
-          // Parent comment
+        // Comment with nested replies
+        .d-flex.gap-3.pb-4.mb-4.border-bottom
           .flex-shrink-0
-            img.rounded-circle(src='https://dummyimage.com/50x50/ced4da/6c757d.jpg', alt='...')
-          .ms-3
-            .fw-bold Commenter Name
-            | If you're going to lead a space frontier, it has to be government; it'll never be private enterprise. Because the space frontier is dangerous, and it's expensive, and it has unquantified risks.
+            img.rounded-circle.border(src='https://dummyimage.com/44x44/ced4da/6c757d.jpg' width='44' height='44' alt='Alex Morgan')
+          .flex-grow-1
+            .d-flex.flex-wrap.justify-content-between.align-items-center.gap-2.mb-1
+              .d-flex.align-items-center.gap-2
+                span.fw-semibold Alex Morgan
+              small.text-body-secondary
+                i.bi.bi-clock.me-1
+                | 2 hours ago
+            p.mb-2
+              | If you're going to lead a space frontier, it has to be government; it'll never be private enterprise. Because the space frontier is dangerous, and it's expensive, and it has unquantified risks.
+            .d-flex.align-items-center.gap-3
+              a.text-decoration-none.text-body-secondary.small(href='#!')
+                i.bi.bi-hand-thumbs-up.me-1
+                | 12
+              a.text-decoration-none.text-body-secondary.small(href='#!')
+                i.bi.bi-reply.me-1
+                | Reply
 
-            // Child comment 1
-            .d-flex.mt-4
-              .flex-shrink-0
-                img.rounded-circle(src='https://dummyimage.com/50x50/ced4da/6c757d.jpg', alt='...')
-              .ms-3
-                .fw-bold Commenter Name
-                | And under those conditions, you cannot establish a capital-market evaluation of that enterprise. You can't get investors.
+            // Nested replies
+            .mt-3.ps-3.border-start.border-2
+              // Child comment 1
+              .d-flex.gap-3.mb-3
+                .flex-shrink-0
+                  img.rounded-circle.border(src='https://dummyimage.com/36x36/ced4da/6c757d.jpg' width='36' height='36' alt='Elena Rivera')
+                .flex-grow-1
+                  .d-flex.flex-wrap.justify-content-between.align-items-center.gap-2.mb-1
+                    .d-flex.align-items-center.gap-2
+                      span.fw-semibold Elena Rivera
+                      span.badge.text-bg-primary Author
+                    small.text-body-secondary
+                      i.bi.bi-clock.me-1
+                      | 1 hour ago
+                  p.mb-2
+                    | And under those conditions, you cannot establish a capital-market evaluation of that enterprise. You can't get investors.
+                  .d-flex.align-items-center.gap-3
+                    a.text-decoration-none.text-body-secondary.small(href='#!')
+                      i.bi.bi-hand-thumbs-up.me-1
+                      | 5
+                    a.text-decoration-none.text-body-secondary.small(href='#!')
+                      i.bi.bi-reply.me-1
+                      | Reply
 
-            // Child comment 2
-            .d-flex.mt-4
-              .flex-shrink-0
-                img.rounded-circle(src='https://dummyimage.com/50x50/ced4da/6c757d.jpg', alt='...')
-              .ms-3
-                .fw-bold Commenter Name
-                | When you put money directly to a problem, it makes a good headline.
+              // Child comment 2
+              .d-flex.gap-3
+                .flex-shrink-0
+                  img.rounded-circle.border(src='https://dummyimage.com/36x36/ced4da/6c757d.jpg' width='36' height='36' alt='Daniel Brooks')
+                .flex-grow-1
+                  .d-flex.flex-wrap.justify-content-between.align-items-center.gap-2.mb-1
+                    .d-flex.align-items-center.gap-2
+                      span.fw-semibold Daniel Brooks
+                    small.text-body-secondary
+                      i.bi.bi-clock.me-1
+                      | 45 minutes ago
+                  p.mb-2
+                    | When you put money directly into a problem, it makes a good headline.
+                  .d-flex.align-items-center.gap-3
+                    a.text-decoration-none.text-body-secondary.small(href='#!')
+                      i.bi.bi-hand-thumbs-up.me-1
+                      | 3
+                    a.text-decoration-none.text-body-secondary.small(href='#!')
+                      i.bi.bi-reply.me-1
+                      | Reply
 
         // Single comment
-        .d-flex
+        .d-flex.gap-3
           .flex-shrink-0
-            img.rounded-circle(src='https://dummyimage.com/50x50/ced4da/6c757d.jpg', alt='...')
-          .ms-3
-            .fw-bold Commenter Name
-            | When I look at the universe and all the ways the universe wants to kill us, I find it hard to reconcile that with statements of beneficence.
+            img.rounded-circle.border(src='https://dummyimage.com/44x44/ced4da/6c757d.jpg' width='44' height='44' alt='Sofia Chen')
+          .flex-grow-1
+            .d-flex.flex-wrap.justify-content-between.align-items-center.gap-2.mb-1
+              .d-flex.align-items-center.gap-2
+                span.fw-semibold Sofia Chen
+              small.text-body-secondary
+                i.bi.bi-clock.me-1
+                | Yesterday
+            p.mb-2
+              | When I look at the universe and all the ways the universe wants to kill us, I find it hard to reconcile that with statements of beneficence.
+            .d-flex.align-items-center.gap-3
+              a.text-decoration-none.text-body-secondary.small(href='#!')
+                i.bi.bi-hand-thumbs-up.me-1
+                | 8
+              a.text-decoration-none.text-body-secondary.small(href='#!')
+                i.bi.bi-reply.me-1
+                | Reply

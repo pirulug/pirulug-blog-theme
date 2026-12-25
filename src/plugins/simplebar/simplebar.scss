@@ -1,5 +1,5 @@
 .simplebar-scrollbar:before {
-  background: $simplebar-scrollbar-bg;
+  background: #fff;
 }
 
 .simplebar-content {
@@ -13,5 +13,5 @@
   position: sticky;
   top: 0;
   left: 0;
-  width: $sidebar-width;
+  width: 260px;
 }
